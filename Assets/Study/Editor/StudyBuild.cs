@@ -29,6 +29,11 @@ namespace Study.EditorTools
         public static string BuildQuestDemo(string arg = null) =>
             Build(BuildTarget.Android, BuildTargetGroup.Android, "Builds/QuestDemo/demo.apk", DemoScenes, DemoProductName, DemoPackageId);
 
+        // Batch mode (-executeMethod) only calls methods without arguments.
+        public static void BatchBuildQuest() => Debug.Log(BuildQuest());
+        public static void BatchBuildQuestDemo() => Debug.Log(BuildQuestDemo());
+        public static void BatchBuildDesktop() => Debug.Log(BuildDesktop());
+
         // Linux build (the only desktop player module installed). The same settings apply to a
         // Windows build once that module is added.
         public static string BuildDesktop(string arg = null)

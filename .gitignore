@@ -121,3 +121,7 @@ InitTestScene*.unity*
 
 # Participant data pulled from the headset and the laptop quiz
 /study_data/
+
+# Unity crash-recovery scenes
+/Assets/_Recovery/
+/Assets/_Recovery.meta

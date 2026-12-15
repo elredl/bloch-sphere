@@ -12,7 +12,7 @@ and a desktop build. The study compares three versions of the same lesson:
 Learning is measured with a 17-item QISCIT-based quiz (15 core items and 2 stretch items),
 taken as a pretest and a posttest on a laptop.
 
-- Demo video (unlisted YouTube): https://youtu.be/ewGEd-DRAjw
+- Demo video (unlisted YouTube): https://youtu.be/o8e3f3k8x9g
 - Paper: `docs/paper/main.tex`
 - Ready-to-run builds: https://github.com/elredl/bloch-sphere/releases/tag/final
   - `lesson.apk`: Quest 3, conditions 2 and 3. Install with `adb install -r lesson.apk`.

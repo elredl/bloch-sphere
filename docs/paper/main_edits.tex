@@ -1,0 +1,26 @@
+% Edits to the main .tex file in Overleaf.
+
+% ---------------------------------------------------------------------------
+% 1. PREAMBLE: add these two lines right after \documentclass[sigconf, nonacm]{acmart}
+% ---------------------------------------------------------------------------
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% ---------------------------------------------------------------------------
+% 2. RELATED WORK, "The Immersion Paradox": replace the last two sentences
+%    ("Because of this, we do not treat ... means more learning.") with:
+% ---------------------------------------------------------------------------
+Because of this, we do not treat immersion as a stand-in for good teaching.
+Instead, we change how students interact with the material while keeping the
+lesson content the same.
+
+% ---------------------------------------------------------------------------
+% 3. RELATED WORK: replace the whole subsection
+%    "Measuring Learning, Load, and Presence" with:
+% ---------------------------------------------------------------------------
+\subsection{Measuring Learning}
+
+To measure learning, we use QISCIT, a test built specifically for quantum
+information science rather than borrowed from general
+physics~\cite{qiscit2026}. It is designed to assess understanding without
+college-level math, which suits a novice sample.

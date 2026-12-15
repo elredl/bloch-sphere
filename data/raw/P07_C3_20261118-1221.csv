@@ -1,0 +1,279 @@
+utc,session_s,lesson_s,participant,condition,stratum,app_version,event,fields
+2026-11-18T19:21:06.965Z,0.001,,P07,3,novice,1.0.0,session_start,source=manual app=1.0.0 unity=6000.6.0f1 platform=Android device=Oculus_Quest_3
+2026-11-18T19:21:07.054Z,0.090,,P07,3,novice,1.0.0,display_rate,hz=90.0 target=90 ok=1
+2026-11-18T19:21:07.059Z,0.095,,P07,3,novice,1.0.0,frame_rate,fps=0.0 worst_ms=11.1 missed=0 frames=1 display_hz=90
+2026-11-18T19:21:07.061Z,0.097,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.008 head_dy=1.411 head_dz=-0.353 head_yaw=-9.4
+2026-11-18T19:21:24.985Z,18.021,,P07,3,novice,1.0.0,hmd_removed,reason=focus_lost step=calibrate head_dx=0.226 head_dy=-0.372 head_dz=0.446 head_yaw=-53.2
+2026-11-18T19:30:24.455Z,557.491,,P07,3,novice,1.0.0,frame_rate,fps=2.9 worst_ms=539415.3 missed=3 frames=1610 display_hz=90
+2026-11-18T19:30:24.818Z,557.854,,P07,3,novice,1.0.0,hmd_returned,away_reason=focus_lost step=calibrate head_dx=0.000 head_dy=-1.200 head_dz=0.000 head_yaw=0.0
+2026-11-18T19:30:24.835Z,557.871,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.017 head_dy=-0.142 head_dz=0.028 head_yaw=9.5
+2026-11-18T19:30:24.848Z,557.884,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.016 head_dy=-0.142 head_dz=0.028 head_yaw=9.8
+2026-11-18T19:30:26.801Z,559.837,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.012 head_dy=0.020 head_dz=-0.146 head_yaw=-13.6
+2026-11-18T19:30:27.657Z,560.693,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.001 head_dy=0.018 head_dz=0.000 head_yaw=0.0
+2026-11-18T19:30:31.181Z,564.217,,P07,3,novice,1.0.0,hmd_removed,reason=user_absent step=calibrate head_dx=-0.008 head_dy=0.028 head_dz=0.058 head_yaw=-2.8
+2026-11-18T19:30:35.425Z,568.461,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.000 head_dy=-0.025 head_dz=0.003 head_yaw=-1.4
+2026-11-18T19:30:35.447Z,568.483,,P07,3,novice,1.0.0,hmd_returned,away_reason=user_absent step=calibrate head_dx=0.001 head_dy=-0.023 head_dz=0.003 head_yaw=-2.4
+2026-11-18T19:30:36.167Z,569.203,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.019 head_dy=-0.144 head_dz=0.001 head_yaw=-7.2
+2026-11-18T19:30:37.613Z,570.649,,P07,3,novice,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.000 head_dy=-0.169 head_dz=0.000 head_yaw=0.0
+2026-11-18T19:30:55.838Z,588.874,,P07,3,novice,1.0.0,calibration,source=headset reason=start still=1 eye_height=1.094 yaw_corrected=-2.9 moved=0.093 plausible=1
+2026-11-18T19:31:04.167Z,597.203,,P07,3,novice,1.0.0,orientation_start,max=120 done_wait=10 input=controllers
+2026-11-18T19:31:24.392Z,617.428,,P07,3,novice,1.0.0,frame_rate,fps=89.3 worst_ms=432.0 missed=3 frames=5360 display_hz=90
+2026-11-18T19:32:03.338Z,656.374,,P07,3,novice,1.0.0,orientation_step,step=select round=1 t=59.18
+2026-11-18T19:32:06.171Z,659.207,,P07,3,novice,1.0.0,orientation_step,step=press round=1 t=62.01
+2026-11-18T19:32:24.392Z,677.428,,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:32:32.805Z,685.841,,P07,3,novice,1.0.0,orientation_grab,round=1 mode=ray t=88.64
+2026-11-18T19:32:35.893Z,688.929,,P07,3,novice,1.0.0,orientation_step,step=rotate round=1 t=91.73
+2026-11-18T19:32:45.892Z,698.928,,P07,3,novice,1.0.0,orientation_end,rounds=1 steps=3 t=101.74
+2026-11-18T19:32:45.897Z,698.933,,P07,3,novice,1.0.0,intro_start,
+2026-11-18T19:32:45.907Z,698.943,,P07,3,novice,1.0.0,intro_box,box=foundation
+2026-11-18T19:32:54.003Z,707.039,,P07,3,novice,1.0.0,intro_next,box=foundation seconds=8.1
+2026-11-18T19:32:59.537Z,712.573,,P07,3,novice,1.0.0,intro_box,box=state
+2026-11-18T19:33:15.726Z,728.762,,P07,3,novice,1.0.0,intro_next,box=state seconds=16.2
+2026-11-18T19:33:21.859Z,734.895,,P07,3,novice,1.0.0,intro_box,box=complex
+2026-11-18T19:33:24.404Z,737.440,,P07,3,novice,1.0.0,frame_rate,fps=89.9 worst_ms=55.6 missed=1 frames=5397 display_hz=90
+2026-11-18T19:33:51.926Z,764.962,,P07,3,novice,1.0.0,intro_next,box=complex seconds=30.1
+2026-11-18T19:33:52.437Z,765.473,,P07,3,novice,1.0.0,intro_box,box=why
+2026-11-18T19:34:10.126Z,783.162,,P07,3,novice,1.0.0,intro_next,box=why seconds=17.7
+2026-11-18T19:34:23.403Z,796.439,,P07,3,novice,1.0.0,intro_box,box=four
+2026-11-18T19:34:24.414Z,797.450,,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:34:36.681Z,809.717,,P07,3,novice,1.0.0,intro_next,box=four seconds=13.3
+2026-11-18T19:34:40.403Z,813.439,,P07,3,novice,1.0.0,intro_box,box=notfree
+2026-11-18T19:35:24.425Z,857.461,,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:35:25.314Z,858.350,,P07,3,novice,1.0.0,intro_next,box=notfree seconds=44.9
+2026-11-18T19:35:38.291Z,871.327,,P07,3,novice,1.0.0,intro_box,box=bloch
+2026-11-18T19:36:02.613Z,895.649,,P07,3,novice,1.0.0,intro_next,box=bloch seconds=24.3
+2026-11-18T19:36:06.536Z,899.572,,P07,3,novice,1.0.0,intro_box,box=globe
+2026-11-18T19:36:24.434Z,917.470,,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=33.3 missed=1 frames=5399 display_hz=90
+2026-11-18T19:36:29.370Z,922.406,,P07,3,novice,1.0.0,intro_next,box=globe seconds=22.8
+2026-11-18T19:36:43.402Z,936.438,,P07,3,novice,1.0.0,intro_box,box=turns
+2026-11-18T19:37:12.012Z,965.048,,P07,3,novice,1.0.0,intro_next,box=turns seconds=28.6
+2026-11-18T19:37:13.713Z,966.749,,P07,3,novice,1.0.0,intro_end,seconds=267.8
+2026-11-18T19:37:13.973Z,967.009,0.000,P07,3,novice,1.0.0,lesson_start,clip=Placeholder Narration duration=915.0
+2026-11-18T19:37:13.984Z,967.020,0.010,P07,3,novice,1.0.0,segment_start,segment=qubit_on_sphere scheduled=0.000
+2026-11-18T19:37:16.092Z,969.128,2.103,P07,3,novice,1.0.0,box_shown,box=1 scheduled=2.100
+2026-11-18T19:37:24.437Z,977.473,2.103,P07,3,novice,1.0.0,frame_rate,fps=89.9 worst_ms=55.6 missed=1 frames=5396 display_hz=90
+2026-11-18T19:38:24.447Z,1037.483,2.103,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:38:43.214Z,1056.250,2.103,P07,3,novice,1.0.0,box_next,box=1 on_box=87.122
+2026-11-18T19:38:43.217Z,1056.253,18.700,P07,3,novice,1.0.0,box_shown,box=2 scheduled=18.700
+2026-11-18T19:39:24.459Z,1097.496,18.700,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:39:34.603Z,1107.639,18.700,P07,3,novice,1.0.0,box_next,box=2 on_box=51.389
+2026-11-18T19:39:34.606Z,1107.642,40.100,P07,3,novice,1.0.0,turn_start,gate=Ry
+2026-11-18T19:39:42.304Z,1115.340,40.100,P07,3,novice,1.0.0,turn_grab,gate=Ry mode=ray at=0.00
+2026-11-18T19:39:48.503Z,1121.539,40.100,P07,3,novice,1.0.0,turn_done,gate=Ry grabs=1 in_turn=13.889
+2026-11-18T19:39:51.637Z,1124.673,40.100,P07,3,novice,1.0.0,step_next,step=turn_Ry(180) in_step=17.033
+2026-11-18T19:39:51.639Z,1124.675,43.600,P07,3,novice,1.0.0,box_shown,box=3 scheduled=43.600
+2026-11-18T19:40:05.715Z,1138.751,43.600,P07,3,novice,1.0.0,box_next,box=3 on_box=14.078
+2026-11-18T19:40:05.717Z,1138.753,56.300,P07,3,novice,1.0.0,box_shown,box=4 scheduled=56.300
+2026-11-18T19:40:24.470Z,1157.506,56.300,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:40:45.747Z,1178.783,56.300,P07,3,novice,1.0.0,box_next,box=4 on_box=40.033
+2026-11-18T19:40:45.752Z,1178.788,78.100,P07,3,novice,1.0.0,box_shown,box=5 scheduled=78.100
+2026-11-18T19:41:05.614Z,1198.650,78.100,P07,3,novice,1.0.0,box_next,box=5 on_box=19.867
+2026-11-18T19:41:05.616Z,1198.652,96.000,P07,3,novice,1.0.0,box_shown,box=6 scheduled=96.000
+2026-11-18T19:41:24.481Z,1217.517,96.000,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:41:27.636Z,1220.672,96.000,P07,3,novice,1.0.0,box_next,box=6 on_box=22.022
+2026-11-18T19:41:28.747Z,1221.783,108.507,P07,3,novice,1.0.0,box_shown,box=7 scheduled=108.500
+2026-11-18T19:41:43.791Z,1236.827,108.507,P07,3,novice,1.0.0,box_next,box=7 on_box=15.044
+2026-11-18T19:41:43.797Z,1236.833,122.500,P07,3,novice,1.0.0,turn_start,gate=Rz
+2026-11-18T19:41:49.836Z,1242.872,122.500,P07,3,novice,1.0.0,turn_grab,gate=Rz mode=ray at=0.00
+2026-11-18T19:41:53.137Z,1246.173,122.500,P07,3,novice,1.0.0,turn_done,gate=Rz grabs=1 in_turn=9.333
+2026-11-18T19:41:55.981Z,1249.017,122.500,P07,3,novice,1.0.0,step_next,step=turn_Rz(90) in_step=12.189
+2026-11-18T19:41:55.984Z,1249.020,126.000,P07,3,novice,1.0.0,turn_start,gate=Rz
+2026-11-18T19:41:59.403Z,1252.439,126.000,P07,3,novice,1.0.0,turn_grab,gate=Rz mode=ray at=0.00
+2026-11-18T19:42:02.080Z,1255.116,126.000,P07,3,novice,1.0.0,turn_done,gate=Rz grabs=1 in_turn=6.089
+2026-11-18T19:42:04.792Z,1257.828,126.000,P07,3,novice,1.0.0,step_next,step=turn_Rz(90) in_step=8.811
+2026-11-18T19:42:04.795Z,1257.831,129.500,P07,3,novice,1.0.0,turn_start,gate=Rz
+2026-11-18T19:42:06.637Z,1259.673,129.500,P07,3,novice,1.0.0,turn_grab,gate=Rz mode=ray at=0.00
+2026-11-18T19:42:08.437Z,1261.473,129.500,P07,3,novice,1.0.0,turn_done,gate=Rz grabs=1 in_turn=3.633
+2026-11-18T19:42:10.747Z,1263.783,129.500,P07,3,novice,1.0.0,step_next,step=turn_Rz(90) in_step=5.956
+2026-11-18T19:42:10.750Z,1263.786,133.000,P07,3,novice,1.0.0,box_shown,box=8 scheduled=133.000
+2026-11-18T19:42:24.492Z,1277.528,133.000,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:43:08.014Z,1321.050,133.000,P07,3,novice,1.0.0,box_next,box=8 on_box=57.267
+2026-11-18T19:43:09.092Z,1322.128,153.301,P07,3,novice,1.0.0,box_shown,box=9 scheduled=153.300
+2026-11-18T19:43:24.492Z,1337.528,153.301,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:43:25.248Z,1338.284,153.301,P07,3,novice,1.0.0,box_next,box=9 on_box=16.156
+2026-11-18T19:43:25.250Z,1338.286,166.000,P07,3,novice,1.0.0,pause_onset,pause=1 task=pause1 scheduled=166.000
+2026-11-18T19:43:32.791Z,1345.827,166.000,P07,3,novice,1.0.0,placement_snap,pause=1 state=0
+2026-11-18T19:43:33.559Z,1346.595,166.000,P07,3,novice,1.0.0,grab_start,pause=1 mode=ray
+2026-11-18T19:43:41.970Z,1355.006,166.000,P07,3,novice,1.0.0,grab_end,pause=1 error=1.5
+2026-11-18T19:43:43.715Z,1356.751,166.000,P07,3,novice,1.0.0,placement_locked,pause=1 x=1.000 y=-0.005 z=-0.025 error=1.5 correct=1 near=+ moved=1 rt=18.456
+2026-11-18T19:43:58.225Z,1371.261,166.000,P07,3,novice,1.0.0,prediction_select,pause=1 choice=50
+2026-11-18T19:44:00.037Z,1373.073,166.000,P07,3,novice,1.0.0,prediction_response,pause=1 answer=50 rt=34.778
+2026-11-18T19:44:02.570Z,1375.606,166.000,P07,3,novice,1.0.0,gate_press,pause=1 rt=37.311
+2026-11-18T19:44:05.570Z,1378.606,166.000,P07,3,novice,1.0.0,feedback_shown,pause=1 type=correct id=correct place_type=correct place_id=correct rt=40.322
+2026-11-18T19:44:17.592Z,1390.628,166.000,P07,3,novice,1.0.0,pause_next,pause=1 in_pause=52.344
+2026-11-18T19:44:17.595Z,1390.631,226.000,P07,3,novice,1.0.0,pause_offset,pause=1 scheduled=226.000
+2026-11-18T19:44:17.596Z,1390.632,226.000,P07,3,novice,1.0.0,segment_start,segment=gates_are_turns scheduled=226.000
+2026-11-18T19:44:18.592Z,1391.628,227.010,P07,3,novice,1.0.0,box_shown,box=10 scheduled=227.000
+2026-11-18T19:44:24.503Z,1397.539,227.010,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5400 display_hz=90
+2026-11-18T19:44:36.970Z,1410.006,227.010,P07,3,novice,1.0.0,box_next,box=10 on_box=18.378
+2026-11-18T19:44:36.972Z,1410.008,246.200,P07,3,novice,1.0.0,box_shown,box=11 scheduled=246.200
+2026-11-18T19:44:49.903Z,1422.939,246.200,P07,3,novice,1.0.0,box_next,box=11 on_box=12.933
+2026-11-18T19:44:49.909Z,1422.945,254.500,P07,3,novice,1.0.0,turn_start,gate=Z
+2026-11-18T19:44:54.914Z,1427.950,254.500,P07,3,novice,1.0.0,turn_grab,gate=Z mode=ray at=0.00
+2026-11-18T19:44:58.826Z,1431.862,254.500,P07,3,novice,1.0.0,turn_done,gate=Z grabs=1 in_turn=8.911
+2026-11-18T19:45:02.092Z,1435.128,254.500,P07,3,novice,1.0.0,step_next,step=turn_Z in_step=12.189
+2026-11-18T19:45:02.094Z,1435.130,258.000,P07,3,novice,1.0.0,box_shown,box=12 scheduled=258.000
+2026-11-18T19:45:21.281Z,1454.317,258.000,P07,3,novice,1.0.0,box_next,box=12 on_box=19.189
+2026-11-18T19:45:22.392Z,1455.428,280.507,P07,3,novice,1.0.0,box_shown,box=13 scheduled=280.500
+2026-11-18T19:45:24.514Z,1457.550,280.507,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-18T19:45:35.959Z,1468.995,280.507,P07,3,novice,1.0.0,box_next,box=13 on_box=13.567
+2026-11-18T19:45:35.964Z,1469.000,298.000,P07,3,novice,1.0.0,box_shown,box=14 scheduled=298.000
+2026-11-18T19:45:51.714Z,1484.750,298.000,P07,3,novice,1.0.0,box_next,box=14 on_box=15.756
+2026-11-18T19:45:51.717Z,1484.753,309.800,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:45:54.836Z,1487.872,309.800,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:45:56.792Z,1489.828,309.800,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=5.067
+2026-11-18T19:45:58.637Z,1491.673,309.800,P07,3,novice,1.0.0,step_next,step=turn_S in_step=6.922
+2026-11-18T19:45:58.639Z,1491.675,313.300,P07,3,novice,1.0.0,box_shown,box=15 scheduled=313.300
+2026-11-18T19:46:04.181Z,1497.217,313.300,P07,3,novice,1.0.0,box_next,box=15 on_box=5.544
+2026-11-18T19:46:05.314Z,1498.350,327.107,P07,3,novice,1.0.0,box_shown,box=16 scheduled=327.100
+2026-11-18T19:46:21.947Z,1514.983,327.107,P07,3,novice,1.0.0,box_next,box=16 on_box=16.633
+2026-11-18T19:46:21.951Z,1514.987,339.300,P07,3,novice,1.0.0,turn_start,gate=X
+2026-11-18T19:46:24.513Z,1517.549,339.300,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:46:25.958Z,1518.994,339.300,P07,3,novice,1.0.0,turn_grab,gate=X mode=ray at=0.00
+2026-11-18T19:46:28.626Z,1521.662,339.300,P07,3,novice,1.0.0,turn_done,gate=X grabs=1 in_turn=6.667
+2026-11-18T19:46:32.626Z,1525.662,339.300,P07,3,novice,1.0.0,step_next,step=turn_X in_step=10.678
+2026-11-18T19:46:32.631Z,1525.667,342.800,P07,3,novice,1.0.0,box_shown,box=17 scheduled=342.800
+2026-11-18T19:46:51.959Z,1544.995,342.800,P07,3,novice,1.0.0,box_next,box=17 on_box=19.333
+2026-11-18T19:46:51.962Z,1544.998,360.300,P07,3,novice,1.0.0,box_shown,box=18 scheduled=360.300
+2026-11-18T19:47:11.626Z,1564.662,360.300,P07,3,novice,1.0.0,box_next,box=18 on_box=19.667
+2026-11-18T19:47:11.631Z,1564.667,373.000,P07,3,novice,1.0.0,turn_start,gate=Y
+2026-11-18T19:47:20.025Z,1573.061,373.000,P07,3,novice,1.0.0,turn_grab,gate=Y mode=ray at=0.00
+2026-11-18T19:47:21.792Z,1574.828,373.000,P07,3,novice,1.0.0,turn_done,gate=Y grabs=1 in_turn=10.156
+2026-11-18T19:47:24.514Z,1577.550,373.000,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:47:27.736Z,1580.772,373.000,P07,3,novice,1.0.0,step_next,step=turn_Y in_step=16.111
+2026-11-18T19:47:27.739Z,1580.775,376.500,P07,3,novice,1.0.0,box_shown,box=19 scheduled=376.500
+2026-11-18T19:47:45.725Z,1598.761,376.500,P07,3,novice,1.0.0,box_next,box=19 on_box=17.989
+2026-11-18T19:47:45.730Z,1598.766,394.800,P07,3,novice,1.0.0,turn_start,gate=H
+2026-11-18T19:47:53.259Z,1606.295,394.800,P07,3,novice,1.0.0,turn_grab,gate=H mode=ray at=0.00
+2026-11-18T19:47:56.392Z,1609.428,394.800,P07,3,novice,1.0.0,turn_done,gate=H grabs=1 in_turn=10.656
+2026-11-18T19:47:58.503Z,1611.539,394.800,P07,3,novice,1.0.0,step_next,step=turn_H in_step=12.778
+2026-11-18T19:47:58.506Z,1611.542,398.300,P07,3,novice,1.0.0,box_shown,box=20 scheduled=398.300
+2026-11-18T19:48:17.137Z,1630.173,398.300,P07,3,novice,1.0.0,box_next,box=20 on_box=18.633
+2026-11-18T19:48:17.140Z,1630.176,417.900,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:48:18.959Z,1631.995,417.900,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:48:20.270Z,1633.306,417.900,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=3.122
+2026-11-18T19:48:22.559Z,1635.595,417.900,P07,3,novice,1.0.0,step_next,step=turn_S in_step=5.422
+2026-11-18T19:48:22.562Z,1635.598,421.400,P07,3,novice,1.0.0,box_shown,box=21 scheduled=421.400
+2026-11-18T19:48:24.514Z,1637.550,421.400,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:48:27.203Z,1640.239,421.400,P07,3,novice,1.0.0,box_next,box=21 on_box=4.644
+2026-11-18T19:48:27.207Z,1640.243,430.000,P07,3,novice,1.0.0,pause_onset,pause=2 task=pause2 scheduled=430.000
+2026-11-18T19:48:32.258Z,1645.294,430.000,P07,3,novice,1.0.0,grab_start,pause=2 mode=ray
+2026-11-18T19:48:37.926Z,1650.962,430.000,P07,3,novice,1.0.0,grab_end,pause=2 error=1.5
+2026-11-18T19:48:41.659Z,1654.695,430.000,P07,3,novice,1.0.0,placement_locked,pause=2 x=-1.000 y=-0.005 z=0.026 error=1.5 correct=1 near=- moved=1 rt=14.444
+2026-11-18T19:48:44.359Z,1657.395,430.000,P07,3,novice,1.0.0,prediction_select,pause=2 choice=50
+2026-11-18T19:48:45.181Z,1658.217,430.000,P07,3,novice,1.0.0,prediction_response,pause=2 answer=50 rt=17.967
+2026-11-18T19:48:47.736Z,1660.772,430.000,P07,3,novice,1.0.0,gate_press,pause=2 rt=20.522
+2026-11-18T19:48:50.737Z,1663.773,430.000,P07,3,novice,1.0.0,feedback_shown,pause=2 type=correct id=correct place_type=correct place_id=correct rt=23.533
+2026-11-18T19:48:55.281Z,1668.317,430.000,P07,3,novice,1.0.0,pause_next,pause=2 in_pause=28.078
+2026-11-18T19:48:55.284Z,1668.320,490.000,P07,3,novice,1.0.0,pause_offset,pause=2 scheduled=490.000
+2026-11-18T19:48:55.285Z,1668.321,490.000,P07,3,novice,1.0.0,segment_start,segment=undo_and_combine scheduled=490.000
+2026-11-18T19:48:57.403Z,1670.439,492.103,P07,3,novice,1.0.0,box_shown,box=22 scheduled=492.100
+2026-11-18T19:49:20.526Z,1693.562,492.103,P07,3,novice,1.0.0,box_next,box=22 on_box=23.122
+2026-11-18T19:49:20.529Z,1693.565,505.200,P07,3,novice,1.0.0,turn_start,gate=X
+2026-11-18T19:49:22.504Z,1695.540,505.200,P07,3,novice,1.0.0,turn_grab,gate=X mode=ray at=0.00
+2026-11-18T19:49:24.514Z,1697.550,505.200,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:49:26.103Z,1699.139,505.200,P07,3,novice,1.0.0,turn_done,gate=X grabs=1 in_turn=5.567
+2026-11-18T19:49:28.314Z,1701.350,505.200,P07,3,novice,1.0.0,step_next,step=turn_X in_step=7.789
+2026-11-18T19:49:28.317Z,1701.353,508.700,P07,3,novice,1.0.0,turn_start,gate=X
+2026-11-18T19:49:32.937Z,1705.973,508.700,P07,3,novice,1.0.0,turn_grab,gate=X mode=ray at=0.00
+2026-11-18T19:49:34.403Z,1707.439,508.700,P07,3,novice,1.0.0,turn_done,gate=X grabs=1 in_turn=6.078
+2026-11-18T19:49:36.736Z,1709.772,508.700,P07,3,novice,1.0.0,step_next,step=turn_X in_step=8.422
+2026-11-18T19:49:36.739Z,1709.775,512.200,P07,3,novice,1.0.0,box_shown,box=23 scheduled=512.200
+2026-11-18T19:49:49.047Z,1722.083,512.200,P07,3,novice,1.0.0,box_next,box=23 on_box=12.311
+2026-11-18T19:49:50.170Z,1723.206,521.607,P07,3,novice,1.0.0,box_shown,box=24 scheduled=521.600
+2026-11-18T19:49:57.959Z,1730.995,521.607,P07,3,novice,1.0.0,box_next,box=24 on_box=7.789
+2026-11-18T19:49:57.962Z,1730.998,528.600,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:49:59.614Z,1732.650,528.600,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:50:00.803Z,1733.839,528.600,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=2.833
+2026-11-18T19:50:02.604Z,1735.640,528.600,P07,3,novice,1.0.0,step_next,step=turn_S in_step=4.644
+2026-11-18T19:50:02.607Z,1735.643,532.100,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:50:06.970Z,1740.006,532.100,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:50:08.204Z,1741.240,532.100,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=5.589
+2026-11-18T19:50:11.281Z,1744.317,532.100,P07,3,novice,1.0.0,step_next,step=turn_S in_step=8.678
+2026-11-18T19:50:11.286Z,1744.322,535.600,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:50:13.358Z,1746.394,535.600,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:50:14.559Z,1747.595,535.600,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=3.267
+2026-11-18T19:50:16.559Z,1749.595,535.600,P07,3,novice,1.0.0,step_next,step=turn_S in_step=5.278
+2026-11-18T19:50:16.563Z,1749.599,539.100,P07,3,novice,1.0.0,turn_start,gate=S
+2026-11-18T19:50:17.726Z,1750.762,539.100,P07,3,novice,1.0.0,turn_grab,gate=S mode=ray at=0.00
+2026-11-18T19:50:19.081Z,1752.117,539.100,P07,3,novice,1.0.0,turn_done,gate=S grabs=1 in_turn=2.511
+2026-11-18T19:50:20.870Z,1753.906,539.100,P07,3,novice,1.0.0,step_next,step=turn_S in_step=4.311
+2026-11-18T19:50:20.872Z,1753.908,542.600,P07,3,novice,1.0.0,box_shown,box=25 scheduled=542.600
+2026-11-18T19:50:24.514Z,1757.550,542.600,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:50:54.303Z,1787.339,542.600,P07,3,novice,1.0.0,box_next,box=25 on_box=33.433
+2026-11-18T19:50:55.403Z,1788.439,558.507,P07,3,novice,1.0.0,box_shown,box=26 scheduled=558.500
+2026-11-18T19:50:59.503Z,1792.539,558.507,P07,3,novice,1.0.0,box_next,box=26 on_box=4.100
+2026-11-18T19:50:59.508Z,1792.544,563.800,P07,3,novice,1.0.0,turn_start,gate=H
+2026-11-18T19:51:01.559Z,1794.595,563.800,P07,3,novice,1.0.0,turn_grab,gate=H mode=ray at=0.00
+2026-11-18T19:51:04.092Z,1797.128,563.800,P07,3,novice,1.0.0,turn_done,gate=H grabs=1 in_turn=4.578
+2026-11-18T19:51:05.781Z,1798.817,563.800,P07,3,novice,1.0.0,step_next,step=turn_H in_step=6.278
+2026-11-18T19:51:05.784Z,1798.820,567.300,P07,3,novice,1.0.0,turn_start,gate=H
+2026-11-18T19:51:06.926Z,1799.962,567.300,P07,3,novice,1.0.0,turn_grab,gate=H mode=ray at=0.00
+2026-11-18T19:51:08.548Z,1801.584,567.300,P07,3,novice,1.0.0,turn_done,gate=H grabs=1 in_turn=2.756
+2026-11-18T19:51:10.536Z,1803.572,567.300,P07,3,novice,1.0.0,step_next,step=turn_H in_step=4.756
+2026-11-18T19:51:10.539Z,1803.575,570.800,P07,3,novice,1.0.0,box_shown,box=27 scheduled=570.800
+2026-11-18T19:51:12.981Z,1806.017,570.800,P07,3,novice,1.0.0,box_next,box=27 on_box=2.444
+2026-11-18T19:51:12.985Z,1806.021,584.800,P07,3,novice,1.0.0,turn_start,gate=H
+2026-11-18T19:51:16.881Z,1809.917,584.800,P07,3,novice,1.0.0,turn_grab,gate=H mode=ray at=0.00
+2026-11-18T19:51:18.747Z,1811.783,584.800,P07,3,novice,1.0.0,turn_done,gate=H grabs=1 in_turn=5.756
+2026-11-18T19:51:20.703Z,1813.739,584.800,P07,3,novice,1.0.0,step_next,step=turn_H in_step=7.722
+2026-11-18T19:51:20.707Z,1813.743,588.300,P07,3,novice,1.0.0,turn_start,gate=Z
+2026-11-18T19:51:21.726Z,1814.762,588.300,P07,3,novice,1.0.0,turn_grab,gate=Z mode=ray at=0.00
+2026-11-18T19:51:24.513Z,1817.549,588.300,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:51:24.616Z,1817.652,588.300,P07,3,novice,1.0.0,turn_done,gate=Z grabs=1 in_turn=3.900
+2026-11-18T19:51:26.503Z,1819.539,588.300,P07,3,novice,1.0.0,step_next,step=turn_Z in_step=5.800
+2026-11-18T19:51:26.506Z,1819.542,591.800,P07,3,novice,1.0.0,box_shown,box=28 scheduled=591.800
+2026-11-18T19:51:38.003Z,1831.039,591.800,P07,3,novice,1.0.0,box_next,box=28 on_box=11.500
+2026-11-18T19:51:38.006Z,1831.042,608.000,P07,3,novice,1.0.0,pause_onset,pause=3 task=pause3 scheduled=608.000
+2026-11-18T19:51:44.336Z,1837.372,608.000,P07,3,novice,1.0.0,grab_start,pause=3 mode=ray
+2026-11-18T19:52:08.847Z,1861.883,608.000,P07,3,novice,1.0.0,grab_end,pause=3 error=179.3
+2026-11-18T19:52:12.148Z,1865.184,608.000,P07,3,novice,1.0.0,placement_locked,pause=3 x=-0.009 y=-0.008 z=1.000 error=179.3 correct=0 near=0 moved=1 rt=34.133
+2026-11-18T19:52:16.381Z,1869.417,608.000,P07,3,novice,1.0.0,prediction_select,pause=3 choice=75
+2026-11-18T19:52:19.748Z,1872.784,608.000,P07,3,novice,1.0.0,prediction_select,pause=3 choice=50
+2026-11-18T19:52:20.626Z,1873.662,608.000,P07,3,novice,1.0.0,prediction_response,pause=3 answer=50 rt=42.611
+2026-11-18T19:52:21.537Z,1874.573,608.000,P07,3,novice,1.0.0,gate_press,pause=3 rt=43.522
+2026-11-18T19:52:24.513Z,1877.549,608.000,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:52:24.547Z,1877.583,608.000,P07,3,novice,1.0.0,feedback_shown,pause=3 type=misconception id=h_always_creates_superposition place_type=misconception place_id=h_always_undoes_h rt=46.544
+2026-11-18T19:52:27.759Z,1880.795,608.000,P07,3,novice,1.0.0,pause_next,pause=3 in_pause=49.756
+2026-11-18T19:52:27.761Z,1880.797,668.000,P07,3,novice,1.0.0,pause_offset,pause=3 scheduled=668.000
+2026-11-18T19:52:27.763Z,1880.799,668.000,P07,3,novice,1.0.0,segment_start,segment=measurement scheduled=668.000
+2026-11-18T19:52:28.792Z,1881.828,669.011,P07,3,novice,1.0.0,box_shown,box=29 scheduled=669.000
+2026-11-18T19:52:52.881Z,1905.917,669.011,P07,3,novice,1.0.0,box_next,box=29 on_box=24.089
+2026-11-18T19:52:52.886Z,1905.922,698.600,P07,3,novice,1.0.0,box_shown,box=30 scheduled=698.600
+2026-11-18T19:53:07.281Z,1920.317,698.600,P07,3,novice,1.0.0,box_next,box=30 on_box=14.400
+2026-11-18T19:53:08.392Z,1921.428,715.401,P07,3,novice,1.0.0,box_shown,box=31 scheduled=715.400
+2026-11-18T19:53:13.659Z,1926.695,715.401,P07,3,novice,1.0.0,box_next,box=31 on_box=5.267
+2026-11-18T19:53:13.662Z,1926.698,720.700,P07,3,novice,1.0.0,turn_start,gate=H
+2026-11-18T19:53:15.548Z,1928.584,720.700,P07,3,novice,1.0.0,turn_grab,gate=H mode=ray at=0.00
+2026-11-18T19:53:18.059Z,1931.095,720.700,P07,3,novice,1.0.0,turn_done,gate=H grabs=1 in_turn=4.389
+2026-11-18T19:53:19.614Z,1932.650,720.700,P07,3,novice,1.0.0,step_next,step=turn_H in_step=5.956
+2026-11-18T19:53:19.616Z,1932.652,724.200,P07,3,novice,1.0.0,box_shown,box=32 scheduled=724.200
+2026-11-18T19:53:24.514Z,1937.550,724.200,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:53:29.992Z,1943.028,724.200,P07,3,novice,1.0.0,box_next,box=32 on_box=10.378
+2026-11-18T19:53:43.381Z,1956.417,743.400,P07,3,novice,1.0.0,step_next,step=measure_demo in_step=13.389
+2026-11-18T19:53:43.384Z,1956.420,753.400,P07,3,novice,1.0.0,box_shown,box=33 scheduled=753.400
+2026-11-18T19:53:51.947Z,1964.983,753.400,P07,3,novice,1.0.0,box_next,box=33 on_box=8.567
+2026-11-18T19:53:52.470Z,1965.506,764.009,P07,3,novice,1.0.0,box_shown,box=34 scheduled=764.000
+2026-11-18T19:53:55.392Z,1968.428,764.009,P07,3,novice,1.0.0,box_next,box=34 on_box=2.922
+2026-11-18T19:53:55.396Z,1968.432,785.800,P07,3,novice,1.0.0,box_shown,box=35 scheduled=785.800
+2026-11-18T19:54:03.547Z,1976.583,785.800,P07,3,novice,1.0.0,box_next,box=35 on_box=8.156
+2026-11-18T19:54:03.549Z,1976.585,807.200,P07,3,novice,1.0.0,box_shown,box=36 scheduled=807.200
+2026-11-18T19:54:07.892Z,1980.928,807.200,P07,3,novice,1.0.0,box_next,box=36 on_box=4.344
+2026-11-18T19:54:07.895Z,1980.931,820.300,P07,3,novice,1.0.0,box_shown,box=37 scheduled=820.300
+2026-11-18T19:54:15.246Z,1988.282,820.300,P07,3,novice,1.0.0,box_next,box=37 on_box=7.356
+2026-11-18T19:54:16.359Z,1989.395,843.201,P07,3,novice,1.0.0,box_shown,box=38 scheduled=843.200
+2026-11-18T19:54:24.513Z,1997.549,843.201,P07,3,novice,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-18T19:54:28.170Z,2001.206,843.201,P07,3,novice,1.0.0,box_next,box=38 on_box=11.811
+2026-11-18T19:54:28.172Z,2001.208,855.000,P07,3,novice,1.0.0,pause_onset,pause=4 task=pause4 scheduled=855.000
+2026-11-18T19:54:34.914Z,2007.950,855.000,P07,3,novice,1.0.0,grab_start,pause=4 mode=ray
+2026-11-18T19:54:52.514Z,2025.550,855.000,P07,3,novice,1.0.0,grab_end,pause=4 error=48.7
+2026-11-18T19:54:54.770Z,2027.806,855.000,P07,3,novice,1.0.0,placement_locked,pause=4 x=0.947 y=0.002 z=-0.321 error=48.7 correct=0 near=+ moved=1 rt=26.589
+2026-11-18T19:55:02.759Z,2035.795,855.000,P07,3,novice,1.0.0,prediction_select,pause=4 choice=25
+2026-11-18T19:55:03.692Z,2036.728,855.000,P07,3,novice,1.0.0,prediction_response,pause=4 answer=25 rt=35.511
+2026-11-18T19:55:05.270Z,2038.306,855.000,P07,3,novice,1.0.0,gate_press,pause=4 rt=37.089
+2026-11-18T19:55:08.269Z,2041.305,855.000,P07,3,novice,1.0.0,measurement_demo,pause=4 shots=100 seed=57
+2026-11-18T19:55:17.792Z,2050.828,855.000,P07,3,novice,1.0.0,feedback_shown,pause=4 type=generic_incorrect id=generic_incorrect place_type=misconception place_id=sixty_reaches_equator rt=49.622
+2026-11-18T19:55:21.669Z,2054.705,855.000,P07,3,novice,1.0.0,pause_next,pause=4 in_pause=53.500
+2026-11-18T19:55:21.672Z,2054.708,915.000,P07,3,novice,1.0.0,pause_offset,pause=4 scheduled=915.000
+2026-11-18T19:55:21.673Z,2054.709,915.000,P07,3,novice,1.0.0,lesson_end,max_late_ms=11.2 paused_s=183.678 steps_s=888.344 boxes=38 steps=22
+2026-11-18T19:55:21.675Z,2054.711,,P07,3,novice,1.0.0,session_end,status=completed events=278

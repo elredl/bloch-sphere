@@ -1,0 +1,6 @@
+participant_code,condition,stratum
+P90,1,novice
+P91,2,novice
+P92,3,novice
+P93,2,math_literate
+P94,3,math_literate

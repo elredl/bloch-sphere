@@ -1,0 +1,818 @@
+%%
+%% Course paper based on the ACM sigconf template (acmart).
+%%
+%% Commands for TeXCount
+%TC:macro \cite [option:text,text]
+%TC:macro \citep [option:text,text]
+%TC:macro \citet [option:text,text]
+%TC:envir table 0 1
+%TC:envir table* 0 1
+%TC:envir tabular [ignore] word
+%TC:envir displaymath 0 word
+%TC:envir math 0 word
+%TC:envir comment 0 0
+%%
+\documentclass[sigconf, nonacm]{acmart}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+\setcopyright{none}
+
+\begin{document}
+
+\title{Does Embodied Manipulation Help Novices Learn Quantum Computing in
+Virtual Reality? A Three-Condition Pilot Study}
+
+\author{Marco Rodriguez}
+\authornote{Both authors contributed equally to this research.}
+\email{marco.rodriguez@colostate.edu}
+\affiliation{%
+  \institution{Colorado State University}
+  \city{Fort Collins}
+  \state{Colorado}
+  \country{USA}
+}
+
+\author{Leo Rodolico}
+\authornotemark[1]
+\email{leo.rodolico@colostate.edu}
+\affiliation{%
+  \institution{Colorado State University}
+  \city{Fort Collins}
+  \state{Colorado}
+  \country{USA}
+}
+
+\renewcommand{\shortauthors}{Rodriguez and Rodolico}
+
+\begin{abstract}
+Quantum computing is difficult to learn because its central objects, qubit
+states and gate operations, are spatial but cannot be observed. Virtual
+reality is an obvious medium for teaching them, yet research on immersive
+learning shows that adding immersion can raise presence, the feeling of
+being in the virtual place, while lowering learning. We built a self-paced
+Bloch sphere lesson on single-qubit states, gates and measurement, and
+compared three versions that share the same text, prediction questions and
+misconception-targeted feedback: a 2D laptop lesson, a passive headset
+lesson in which the learner watches each gate turn, and an embodied headset
+lesson in which the learner makes every lesson turn by hand. Twelve
+participants, four per condition, answered 17 items (15 core) from the
+Quantum Information Science Concept Inventory (QISCIT) before and after the
+lesson. All twelve completed the session. The mean core score rose from 5.3
+to 8.2, and ten of twelve participants improved. Mean gains were $+1.5$ for
+the 2D lesson, $+5.5$ for the passive headset lesson and $+1.5$ for the
+embodied lesson. The passive headset lesson thus produced the largest
+gains, though the groups were too small to test this, and the results give
+no sign that making the turns by hand helps learning. Lesson logs also
+identified one participant who appeared to rush through the lesson and the
+test.
+\end{abstract}
+
+\keywords{3D user interfaces; virtual reality; quantum computing
+education; embodied interaction; instructional design}
+
+\maketitle
+
+\section{Introduction}
+
+Quantum computing is moving from research labs into undergraduate courses,
+driven in part by demand from the quantum industry~\cite{fox2020}, but its
+basic ideas are hard to teach. A qubit's state, the gates that change it, and
+the effect of measurement cannot be observed directly, and students who learn
+the formal rules still hold persistent misconceptions about superposition and
+about how quantum computers differ from classical
+ones~\cite{meyer2022,passante2015}. The standard single-qubit picture, the
+Bloch sphere, turns states into points on a sphere and gates into rotations,
+but students misread that picture as well~\cite{hu2024}.
+
+A short primer helps here. A qubit, the basic unit of a quantum computer,
+can be in a combination of 0 and 1 called a superposition. Measuring it
+always gives 0 or 1, with probabilities set by its state, and a gate is an
+operation that changes the state. On the Bloch sphere
+(Figure~\ref{fig:lesson}), the state is an arrow from the center: the north
+pole is 0 and the south pole is 1, the arrow's height sets the probability
+of measuring 0, and its direction around the equator, called the phase,
+cannot be seen in a single measurement. Every single-qubit gate is a
+rotation of the arrow about an axis.
+
+Because the Bloch sphere is three-dimensional and gates are rotations,
+virtual reality (VR) seems a natural way to teach it: learners can see the
+sphere in depth and turn the state with their own hands. Research on
+immersive learning warns against assuming this helps. Immersion, how fully
+a system surrounds the senses (a headset more than a monitor), can raise
+interest and motivation while lowering learning~\cite{parong2018}, and the
+benefits of VR seem to depend on instructional design more than on
+immersion itself~\cite{meyeromdahl2019}. In quantum education
+specifically, few XR systems have been tested against any
+alternative~\cite{song2024}.
+
+We built a self-paced Bloch sphere lesson on single-qubit states, gates and
+measurement, grounded in the Cognitive Affective Model of Immersive Learning
+(CAMIL)~\cite{camil}, and made three versions of it that share the same text,
+prediction questions and feedback. In a 2D version the learner watches each
+gate turn on a laptop. In a passive VR version the learner watches the same
+turns in a headset. In an embodied VR version the learner makes every lesson
+turn by hand with a controller. The two headset versions differ in how much
+the learner acts on the sphere, and the laptop version presents the same
+content on a flat screen.
+
+This paper makes three contributions: (1) a content-matched lesson in which
+the display and the interaction vary between conditions while the text,
+questions and feedback stay the same; (2) descriptive pilot results from 12
+participants on 17 QISCIT items, which so far show no advantage for
+embodied manipulation; and (3) an example of how event logs from a
+self-paced lesson can flag a participant who did not engage.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[height=4cm]{figures/lesson_turn_c3.jpg}\hfill
+  \includegraphics[height=4cm]{figures/lesson_pause_question.jpg}\hfill
+  \includegraphics[height=4cm]{figures/lesson_measurements.jpg}
+  \caption{The lesson in the headset. Left: a gate turn in the embodied
+    condition (C3). The learner grabs the tip of the state vector and turns
+    it the way the amber guide points, about the gate's axis (dashed); the
+    gate's symbol (here H) rides on the tip. In C1 and C2 the same turn plays
+    as a 3\,s animation. Center: the first question of pause~2 in the
+    passive condition (C2), where the learner picks the end state from a
+    list; in C1 and C3 the learner drags a dim copy of the vector to the
+    predicted spot instead. Right: pause~4 measures the same state 100
+    times and counts the results (here 83 of 100 done; 77\% gave 0).}
+  \Description{Three screenshots of a wireframe sphere with labeled axes and
+    a glowing state vector on a dark grid. The first shows an instruction
+    panel, a dashed tilted axis, a gate icon and a curved amber arrow. The
+    second shows a question panel with six state buttons. The third shows a
+    bar chart of measurement counts next to the sphere.}
+  \label{fig:lesson}
+\end{figure*}
+
+\section{Related Work}
+\label{sec:related}
+
+Our study sits where three literatures meet: what makes quantum computing
+hard to learn, whether immersive VR helps with learning in general, and
+whether learning by acting with the body adds anything beyond watching.
+
+\subsection{Learning Quantum Computing}
+
+A survey of 63 instructors found a set of topics, including superposition,
+that at least 80\% of introductory quantum computing courses
+share~\cite{meyer2024qis}. Students nonetheless hold persistent
+difficulties. Passante et al.\ found that students who can use superposition
+to calculate measurement probabilities often cannot say how a superposition
+differs experimentally from a mixed state, a qubit that simply is 0 or 1
+with some probability~\cite{passante2015}. Meyer et al.\ interviewed students
+in a quantum computing course and found that they struggled to tell
+exponential from linear scaling and often described the difference between
+classical and quantum computers as one of analog versus digital; asking them
+to consider analog classical computers helped~\cite{meyer2022}. With two
+particles, which can be entangled (linked so that their joint state cannot
+be described one particle at a time), Kohnle and Deffebach found that
+students believed all entangled states must be maximally entangled (linked
+as strongly as possible), and that particles in a product state (one with no
+entanglement) must have definite spin values~\cite{kohnle2015}.
+Research-based tutorials can help. Hu et al.\ developed a tutorial on the
+basics of quantum computing that improved student understanding, although
+difficulties with quantum gates and Dirac notation (the standard way of
+writing states, such as $|0\rangle$) remained~\cite{hu2024quilt}. These
+difficulties are what our feedback targets: when a wrong answer to a pause
+question matches a known misconception, the feedback explains that
+misconception.
+
+\subsection{The Bloch Sphere and Visual Qubit Representations}
+
+The Bloch sphere is the standard single-qubit picture, but it is not
+self-explanatory. Hu et al.\ built and validated a tutorial on the Bloch
+sphere after finding that students had trouble relating a state's
+mathematical form to the sphere, including mixing up the polar angle (how
+far the arrow tilts down from the north pole) with the azimuthal angle (its
+direction around the equator). Students' performance improved after the
+tutorial~\cite{hu2024}. Qerimi et al.\ developed a category system for
+describing visual qubit representations, including the Bloch sphere, and
+evaluated it with expert ratings~\cite{qerimi2025}. Both lines of work
+suggest treating the sphere as a representation that needs support, not as
+a display that explains itself. Our lesson therefore animates each gate as a
+continuous rotation and ends every segment with prediction questions.
+
+\subsection{XR Systems for Quantum Education}
+
+Empirical evidence for XR in quantum instruction is sparse. Song et al.\
+reviewed 19 XR-in-quantum articles and found that design-and-development
+work dominated, empirical studies were scarce, and educational learning
+theories were largely absent~\cite{song2024}. Yan et al.\ describe a
+sandbox VR environment in which learners spawn a Bloch sphere and apply
+gates, but their paper outlines the design and reports no learning
+evaluation~\cite{yan2025}. Karunathilaka et al.'s Intuit overlays quantum
+behaviors onto familiar objects in AR and was evaluated through user and
+expert interviews~\cite{karunathilaka2025}. The only controlled comparison we
+found is by Zable et al., who compared VR with a desktop applet in a user
+study with 24 participants. A Bloch sphere tutorial was well suited to VR,
+mathematics literacy mattered more in VR, and VR did not significantly
+improve learning of multi-qubit content~\cite{zable2020}. Because VR and a
+desktop applet differ in display, interaction and visual fidelity at once,
+the source of any difference is hard to isolate. Our three conditions share
+all of their content, so any difference between them comes from the display
+or the interaction.
+
+\subsection{Immersion and Instructional Design}
+
+Immersion does not automatically produce learning. Parong and Mayer found
+that students who studied a science lesson as a self-directed slideshow
+scored higher on a posttest than students who studied it in immersive VR,
+although the VR group reported more motivation, interest and
+engagement~\cite{parong2018}. Makransky et al.\ reported a similar pattern:
+students enjoyed an immersive lab simulation more and felt more present,
+but learned no better than from a video~\cite{makransky2021}. Adler et al.\
+compared headset and desktop versions of the same lesson. Both improved
+knowledge, but the desktop group made larger gains in procedural knowledge
+(knowing how to carry out steps), sensor data suggested higher cognitive
+load (mental effort) in the headset, and reported presence did not
+differ~\cite{adler2025}. Makransky and Mayer summarize the pattern as an
+immersion principle: immersive media do not necessarily improve learning,
+but effective instructional methods within them can~\cite{makransky2022}.
+Reviews point the same way. Hamilton et al.\ stressed the need for rigorous
+methods in studies comparing headset VR with less immersive
+teaching~\cite{hamilton2021}, and a meta-analysis of VR for practical skills
+in science and engineering found a moderate positive effect overall, with no
+significant advantage for high over low immersion~\cite{yang2024}. Buchner
+and Mulders reviewed 130 studies and found that media comparison is still
+the most common design, though value-added and learner-treatment-interaction
+designs have grown; presence and cybersickness were measured in only about
+39\% and 10\% of studies~\cite{buchner2026}.
+
+If the headset alone is not the active ingredient, the question becomes
+which design choices make it work. Pre-training, teaching key terms before
+the main lesson, improved immediate knowledge, transfer (applying what was
+learned to new problems) and self-efficacy (confidence in one's own
+ability) when a lesson was delivered in immersive VR but not when it was
+delivered as video~\cite{meyeromdahl2019}. Carrying out the learned
+procedures with concrete manipulatives (physical objects to handle) after a
+VR lesson improved procedural knowledge and transfer~\cite{makransky2021}.
+Not every addition helps, however. Segmenting a lesson into parts the
+learner advances through helped transfer in one VR study~\cite{klingenberg2023}
+but lowered knowledge in another~\cite{wyssenbach2025}, and a written
+self-explanation task after an immersive simulation did not improve
+learning and raised extraneous load, effort spent on things that do not
+serve learning~\cite{elme2022}. Together these studies suggest that a
+scaffold works only when it fits the task and the learner, which is why we
+keep the instructional design identical across our conditions.
+
+\subsection{Embodied Learning and Active Engagement}
+
+Embodied cognition research asks whether learners understand material better
+when they act on it with their bodies. Skulmowski and Rey organize this work
+along two dimensions: how much bodily activity a task involves, and how
+closely that activity is tied to the learning task~\cite{skulmowski2018}.
+Johnson-Glenberg argues that a movement counts as embodied for learning when
+it is well mapped to the content, and she proposes design principles for
+immersive VR with hand controls~\cite{johnsonglenberg2018}. The evidence is
+mixed. In a study with 109 college students, lessons that differed in
+embodiment and platform produced significant learning gains in every
+condition, with no effect of embodiment or platform on immediate
+learning~\cite{johnsonglenberg2016}. In a later study, all three embodied
+conditions outperformed a text-and-symbols control on a keyboard test, and
+the two gesture-based conditions outperformed a passive condition on a
+gesture-based test~\cite{johnsonglenberg2017}. A review of immersive VR in
+STEM found that most reviewed systems reported positive effects on learning
+and recommended designing for higher degrees of embodiment, but many of the
+studies had small samples, and the authors advised that interaction features
+should align with instructional goals~\cite{acevedo2024}. Our embodied
+condition tests whether hand-made turns help when the rest of the lesson is
+held constant.
+
+The ICAP framework offers one reason for such mixed results. It classifies
+learners' engagement as passive (receiving information), active
+(manipulating it), constructive (generating something new, such as a
+prediction or explanation) or interactive (building ideas with a partner),
+and predicts that learning improves in that order~\cite{chi2014}. In ICAP
+terms, watching a turn in C1 and C2 is passive, and making a guided turn in
+C3 is active, because the guide decides where the hand goes. The prediction
+questions shared by all conditions are constructive. ICAP therefore
+predicts only a small benefit from the hand-made turns themselves, and a
+larger one from the predictions.
+
+\subsection{Theoretical Grounding: The CAMIL Model}
+
+To guide our design, we build on the Cognitive Affective Model of Immersive
+Learning (CAMIL). CAMIL identifies presence and agency, the sense of being
+in control of one's actions, as the psychological affordances of learning
+in immersive VR. It describes how immersion, control and representational
+fidelity (how realistic and stable the virtual scene looks and behaves)
+support them. It names six affective and cognitive factors that lead to
+learning outcomes: interest, motivation, self-efficacy, embodiment,
+cognitive load and self-regulation. It also holds that media interact with
+method, so methods that suit immersive VR matter more than the medium
+alone~\cite{camil}. We take two points from this. First, control and
+embodiment are mechanisms worth testing, not benefits to assume. Second, the
+method must carry the learning, so every segment of our lesson ends in a
+prediction pause in all three conditions.
+
+
+\section{Method}
+\label{sec:methodology}
+
+We ran 12 sessions, one participant at a time, on 17, 18, 29 and 30
+November 2026. The procedure was the same in every session.
+
+\subsection{Research Questions}
+
+\begin{description}
+  \item[RQ1:] Does an embodied, prediction-driven immersive lesson produce
+    greater conceptual gain in single-qubit quantum computing than a passive
+    immersive lesson or a 2D lesson?
+  \item[RQ2:] Does prior math background change how much the embodied
+    lesson helps, as Zable et al.\ observed for mathematically literate
+    participants~\cite{zable2020}?
+\end{description}
+
+We originally planned to ask whether the embodied lesson lowers extraneous
+cognitive load. We dropped the questionnaires from the study
+(Section~\ref{sec:measures}), so this paper does not address that question.
+
+\subsection{Design}
+
+The study used a three-condition between-subjects design, so that no
+participant saw the lesson twice. Each participant's condition was drawn
+independently and uniformly at random from the three conditions, and entered
+by hand on the headset or the laptop at the start of the session. Assignment
+was not blocked by math background, so the two math background groups
+(Section~\ref{sec:participants}) are spread unevenly over the conditions.
+By chance, each condition ended up with four participants.
+
+All three conditions used the same lesson: the same text, the same segments
+in the same order, the same four pauses, and the same questions and
+feedback. The lesson was self-paced. Text appeared in boxes, and the
+participant pressed Next to move on, so time on task varied from person to
+person and was logged. The conditions differed in the display (laptop or
+headset) and in how the learner acted on the sphere
+(Table~\ref{tab:conditions}). C3 learners made the lesson's gate turns by
+hand; C1 and C2 learners watched them. In the pauses, C1 and C3 learners
+answered the placement question by moving a vector and started each turn
+with a button, while C2 learners picked from a list and watched the turn
+start by itself. No two conditions therefore differ in exactly one factor:
+C2 and C3 share the display but differ in every interaction with the
+sphere, and C1 and C2 differ in display and in how the pause questions were
+answered.
+
+\begin{table}[t]
+  \caption{The three conditions. Everything not listed, including all text,
+    questions and feedback, was identical.}
+  \label{tab:conditions}
+  \small
+  \begin{tabular}{@{}p{0.22\columnwidth}p{0.22\columnwidth}p{0.22\columnwidth}p{0.22\columnwidth}@{}}
+    \toprule
+    & \textbf{C1: 2D laptop} & \textbf{C2: Passive VR} & \textbf{C3: Embodied VR} \\
+    \midrule
+    Display & laptop, mouse & Quest~3 & Quest~3 \\
+    Lesson turns (21) & watched (3\,s animation) & watched (3\,s animation) & made by hand along a guide \\
+    Pause question 1: where the vector will end up & drag a dim vector with the mouse & pick from a list & drag a dim vector with the controller \\
+    Pause question 2: chance of measuring 0 & buttons, mouse & buttons, controller ray & buttons, controller ray \\
+    Pause turns (4) & press the gate button, then watch & watched & press the gate button, then watch \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Participants}
+\label{sec:participants}
+
+Twelve participants took part, four in each condition. Following Zable et
+al.~\cite{zable2020}, we classed participants as math-literate if they
+reported formal education in complex numbers and as novices otherwise. Four
+participants were math-literate (one in C1, two in C2, one in C3) and eight
+were novices. Participants were friends, family members and classmates of
+the authors, recruited informally, and received no compensation.
+Participants were identified only by codes. Codes P06 and P12 were not
+assigned. All twelve completed the session; nobody withdrew.
+
+\subsection{Apparatus}
+
+The headset conditions ran on a Meta Quest~3 with its controllers (no hand
+tracking), with the display set to 90\,Hz. C1 ran on a laptop (HP ProBook
+450 G9) at 1920$\times$1080 and 60\,Hz, with mouse input. Both versions
+were built in Unity 6 (6000.6.0f1) from the same project and were version
+1.0.0 in every session. The knowledge test ran as a web page on the laptop.
+
+The app logged events, not continuous tracking. Each row held a timestamp,
+the participant code, condition and math background group, and the event:
+session start and end, lesson text boxes and Next presses, segment starts,
+pause onset and offset, the answers to both pause questions and their
+response times, feedback shown, grabs and turns, headset removal and return
+(Quest), window focus changes (laptop), and frame rate every 60\,s.
+
+\subsection{Lesson}
+
+The lesson has a short introduction and four segments: one qubit on the
+Bloch sphere; gates as turns; undoing and combining gates; and interference
+and measurement. Each segment is a series of steps, in which a text box is
+usually followed by a gate turn, and ends in a prediction pause. In all, the
+lesson had 38 text boxes (9 in the introduction) and 22 steps, 21 of which
+contained a gate turn. For example, one text box explains that ``the X gate
+is a half turn about the x axis''; the turn that follows takes the arrow
+from 0 at the top to 1 at the bottom, and the next box points out that X
+flips a qubit, like flipping an ordinary bit. In C1 and C2 each turn played
+as an animation. In C3 the gate's axis and a direction guide appeared, and
+the participant grabbed the tip of the state vector and turned it along the
+gate's arc; the vector followed the hand forward only and stopped at the end
+of the arc (Figure~\ref{fig:lesson}, left).
+
+In each pause the sphere dimmed and the participant answered two questions
+about the next operation before seeing it. First, they marked where the
+state vector would end up (Figure~\ref{fig:lesson}, center). Second, they
+predicted how often a measurement of the resulting state would give 0, by
+choosing one of five percentages. In pause~2, for example, the arrow points
+along the $y$ axis and the participant is asked where it will point after
+S, a quarter turn about the vertical axis, and then how often a measurement
+will give 0 (the answers: along the negative $x$ axis, and 50\%). Each
+answer could be changed until the participant pressed Lock in. The
+operation then played, and feedback on both answers followed. Feedback
+either confirmed a correct answer, explained the specific misconception a
+wrong answer pointed to, or gave a general explanation for wrong answers
+that matched no known misconception. Before its feedback, pause~4 also
+measured the state 100 times and showed the counts as a histogram
+(Figure~\ref{fig:lesson}, right). Interference, the topic of the last
+segment, is the effect by which phase, invisible to a single measurement,
+changes the outcome of later gates.
+
+\subsection{Measures}
+\label{sec:measures}
+
+\paragraph{Knowledge test.} To measure learning we used
+QISCIT~\cite{qiscit2026}, a concept inventory built specifically for quantum
+information science and designed to assess understanding without
+college-level math, which suits a novice sample. We used 17 of its items:
+the 15 that match the lesson's content (items 5, 6, 8, 9, 10, 15, 19--23,
+26, 28, 30 and 31; the core score) plus 2 harder stretch items (17 and 24).
+All core items have four answer choices except item~8, which has five, so
+guessing alone gives an expected core score of 3.7. Participants took the
+same 17 items before and after the lesson. A glossary was available during
+both tests and no right or wrong answers were shown. Participants could go
+back and change answers; we scored the last answer given to each item. The
+primary outcome was the core score (0--15).
+
+\paragraph{Engagement.} From the lesson logs: time spent on each lesson text
+box, lesson duration, and the number of pauses in which the measurement
+prediction (the second question) was correct (0--4). The placement answers
+were logged but are not analyzed here.
+
+\paragraph{Dropped measures.} We originally planned transfer items,
+extraneous load questions, the NASA-TLX, a presence scale, a simulator
+sickness questionnaire, and interest and self-efficacy items. We dropped all
+of these to keep sessions short.
+
+\subsection{Procedure}
+
+\begin{enumerate}
+  \item \textbf{Consent.} The experimenter explained the study, that
+    participation was voluntary, and that the participant could stop at any
+    time. Participants gave verbal consent and said whether they had formal
+    education in complex numbers.
+  \item \textbf{Pretest.} The 17 QISCIT items on the laptop (median
+    16.1\,min, range 6.1--29.7).
+  \item \textbf{Orientation.} One practice round in the lesson's
+    environment: select a target, press a button, and turn a cube about an
+    axis. Headset participants used the controllers and laptop participants
+    used the mouse.
+  \item \textbf{Lesson.} The self-paced lesson described above (median
+    16.2\,min, range 7.0--21.6).
+  \item \textbf{Posttest.} The same 17 items on the laptop (median 8.6\,min,
+    range 4.5--34.9).
+\end{enumerate}
+
+\subsection{Analysis}
+
+With 12 participants in groups of 4, we analyzed the data descriptively. We
+report each participant's scores and each group's means, standard
+deviations and ranges, and run no significance tests. We originally planned
+an ANCOVA on posttest scores with pretest as covariate, but groups of four
+are too small for it. Quiz scores were recomputed from the raw logs with
+Python scripts (\texttt{tools/analyze\_pilot.py} and
+\texttt{tools/combine\_all12.py} in the project repository,
+\url{https://github.com/elredl/bloch-sphere}), which matched the quiz app's
+own scores in all 24 tests (12 pretests and 12 posttests). The event logs
+are not in the repository; they are kept by the authors.
+
+\subsection{Ethics}
+
+This study was a course project and was not reviewed by the Institutional
+Review Board; its results are reported only for the course. Data are
+identified only by participant code, are kept by the authors, and are used
+only for this course. The app recorded no names and no continuous head or
+hand tracking.
+
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Completion}
+\label{sec:completion}
+
+All twelve participants completed the pretest, all 22 lesson steps and the
+posttest. No participant withdrew, and every participant answered both
+questions in all four pauses. Seven of the eight headset participants took
+the headset off at some point (19 times in total), all before the lesson
+started, because both tests were taken on the laptop. For eleven
+participants, rendering held at the display rate during the lesson
+(60\,Hz on the laptop, 90\,Hz on the headset). The exception was P05 (C1),
+whose session ran on a Linux PC instead of the study laptop and rendered at
+about 23 frames per second (lowest logged value 22.2). We kept P05 in the
+analysis. Lesson time varied widely, as expected for a self-paced lesson
+(median 16.2\,min, range 7.0--21.6).
+
+\subsection{Knowledge Test}
+
+Table~\ref{tab:scores} gives each participant's core score,
+Table~\ref{tab:conditions-summary} summarizes each condition, and
+Figure~\ref{fig:slopes} plots both. Across all twelve, the mean core score
+rose from 5.33 ($SD = 1.72$) before the lesson to 8.17 ($SD = 2.59$) after
+it, a mean gain of 2.83 items out of 15 ($SD = 2.82$; median 3, range $-2$
+to $+8$). Ten of the twelve improved. The two stretch items were rarely
+answered correctly (item~17: 2 participants before, 2 after; item~24: 2
+before, 5 after), so we leave them out of the core score.
+
+By condition, all three groups started at similar levels (means 5.0--5.5).
+Mean core gains were $+1.5$ for C1, $+5.5$ for C2 and $+1.5$ for C3. Every
+C2 participant improved by at least 3 items, and all four C2 posttest
+scores (10--12) were higher than every posttest score in the other two
+conditions (at most 9). With four participants per condition and
+no significance tests, these differences do not establish that any
+condition works better. They do not support the hypothesis that embodied
+manipulation helps learning (RQ1): the embodied group gained no more than
+the 2D group, and less than the passive headset group.
+
+The four math-literate participants gained a mean of 3.75 items (range 3 to
+6), against 2.38 for the eight novices (range $-2$ to $+8$). This is in the
+direction Zable et al.\ observed~\cite{zable2020} (RQ2), but the difference
+is small next to the spread among novices, and the largest gain (P08, $+8$)
+was a novice's. In C2, both novices (P04, P08) gained more than either
+math-literate participant (P02, P10). With one or two math-literate
+participants per condition, we cannot say whether math background changes
+the effect of embodiment.
+
+\begin{table}[t]
+  \caption{Core knowledge score (out of 15) before and after the lesson,
+    lesson time, median time on a lesson text box, and pauses in which the
+    measurement prediction was correct. $^{*}$Math-literate.}
+  \label{tab:scores}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}llrrrrrr@{}}
+    \toprule
+    ID & Cond. & Pre & Post & Gain & \shortstack{Lesson\\(min)} & \shortstack{Median s\\per text box} & Pred. \\
+    \midrule
+    P03$^{*}$ & C1 & 6 & 9  & $+3$ & 8.8  & 5.4  & 1/4 \\
+    P05 & C1 & 5 & 6  & $+1$ & 16.0 & 13.4 & 2/4 \\
+    P11 & C1 & 7 & 5  & $-2$ & 16.4 & 11.1 & 1/4 \\
+    P14 & C1 & 2 & 6  & $+4$ & 11.5 & 7.0  & 2/4 \\
+    \midrule
+    P02$^{*}$ & C2 & 6 & 12 & $+6$ & 16.1 & 14.3 & 2/4 \\
+    P04 & C2 & 5 & 10 & $+5$ & 16.3 & 11.7 & 3/4 \\
+    P08 & C2 & 3 & 11 & $+8$ & 16.9 & 15.6 & 2/4 \\
+    P10$^{*}$ & C2 & 8 & 11 & $+3$ & 19.4 & 14.9 & 3/4 \\
+    \midrule
+    P01 & C3 & 5 & 4  & $-1$ & 7.0  & 1.9  & 1/4 \\
+    P07 & C3 & 4 & 7  & $+3$ & 18.1 & 14.7 & 2/4 \\
+    P09$^{*}$ & C3 & 6 & 9  & $+3$ & 15.8 & 9.9  & 0/4 \\
+    P13 & C3 & 7 & 8  & $+1$ & 21.6 & 14.2 & 4/4 \\
+    \midrule
+    \multicolumn{2}{@{}l}{Mean} & 5.3 & 8.2 & $+2.8$ & 15.3 & & 23/48 \\
+    \multicolumn{2}{@{}l}{SD}   & 1.7 & 2.6 & 2.8    & 4.2  & & \\
+    \multicolumn{2}{@{}l}{Median} & 5.5 & 8.5 & $+3$ & 16.2 & 12.6 & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Summary by condition ($n = 4$ each). Scores are mean core scores
+    out of 15 (SD); gain range in brackets. Lesson time is the median.}
+  \label{tab:conditions-summary}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lccccccc@{}}
+    \toprule
+    Cond. & Math-lit. & Pre & Post & Gain & Improved & Pred. & Lesson \\
+    \midrule
+    C1 & 1 & 5.0 (2.2) & 6.5 (1.7) & $+1.5$ [$-2$, $+4$] & 3/4 & 6/16 & 13.8 \\
+    C2 & 2 & 5.5 (2.1) & 11.0 (0.8) & $+5.5$ [$+3$, $+8$] & 4/4 & 10/16 & 16.6 \\
+    C3 & 1 & 5.5 (1.3) & 7.0 (2.2) & $+1.5$ [$-1$, $+3$] & 3/4 & 7/16 & 16.9 \\
+    \midrule
+    All & 4 & 5.3 (1.7) & 8.2 (2.6) & $+2.8$ [$-2$, $+8$] & 10/12 & 23/48 & 16.2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \begin{tikzpicture}
+    \definecolor{cA}{HTML}{4F67C4}
+    \definecolor{cB}{HTML}{D98A1C}
+    \definecolor{cC}{HTML}{1F95A3}
+    \begin{groupplot}[
+        group style={group size=3 by 1, horizontal sep=1.0cm,
+                     yticklabels at=edge left, ylabels at=edge left},
+        width=0.37\textwidth, height=5.2cm,
+        xmin=-0.3, xmax=1.3, ymin=0, ymax=15,
+        xtick={0,1}, xticklabels={Before, After},
+        ytick={0,3,6,9,12,15},
+        ylabel={Core score (out of 15)},
+        axis line style={gray!60}, tick style={gray!60},
+        ymajorgrids, grid style={gray!20},
+        axis x line*=bottom, axis y line*=left,
+        title style={font=\small\bfseries},
+        every axis plot/.append style={line width=0.6pt, mark size=1.6pt},
+      ]
+      % C1: 2D laptop
+      \nextgroupplot[title={C1: 2D laptop \quad $+1.5$}]
+      \draw[gray, dashed] (axis cs:-0.3,3.7) -- (axis cs:1.3,3.7);
+      \node[gray, font=\scriptsize, anchor=south east] at (axis cs:1.3,3.7) {chance};
+      \addplot[cA!50, mark=*] coordinates {(0,6) (1,9)};
+      \addplot[cA!50, mark=*] coordinates {(0,5) (1,6)};
+      \addplot[cA!50, mark=*] coordinates {(0,7) (1,5)};
+      \addplot[cA!50, mark=*] coordinates {(0,2) (1,6)};
+      \addplot[cA, mark=*, line width=2.2pt, mark size=3pt] coordinates {(0,5.0) (1,6.5)};
+      \node[cA, font=\scriptsize\bfseries, anchor=east] at (axis cs:-0.06,5.0) {5.0};
+      \node[cA, font=\scriptsize\bfseries, anchor=west] at (axis cs:1.06,6.5) {6.5};
+      % C2: passive VR
+      \nextgroupplot[title={C2: Passive VR \quad $+5.5$}]
+      \draw[gray, dashed] (axis cs:-0.3,3.7) -- (axis cs:1.3,3.7);
+      \addplot[cB!50, mark=square*] coordinates {(0,6) (1,12)};
+      \addplot[cB!50, mark=square*] coordinates {(0,5) (1,10)};
+      \addplot[cB!50, mark=square*] coordinates {(0,3) (1,11)};
+      \addplot[cB!50, mark=square*] coordinates {(0,8) (1,11)};
+      \addplot[cB, mark=square*, line width=2.2pt, mark size=3pt] coordinates {(0,5.5) (1,11.0)};
+      \node[cB, font=\scriptsize\bfseries, anchor=east] at (axis cs:-0.06,5.5) {5.5};
+      \node[cB, font=\scriptsize\bfseries, anchor=west] at (axis cs:1.06,11.0) {11.0};
+      % C3: embodied VR
+      \nextgroupplot[title={C3: Embodied VR \quad $+1.5$}]
+      \draw[gray, dashed] (axis cs:-0.3,3.7) -- (axis cs:1.3,3.7);
+      \addplot[cC!50, mark=triangle*] coordinates {(0,5) (1,4)};
+      \addplot[cC!50, mark=triangle*] coordinates {(0,4) (1,7)};
+      \addplot[cC!50, mark=triangle*] coordinates {(0,6) (1,9)};
+      \addplot[cC!50, mark=triangle*] coordinates {(0,7) (1,8)};
+      \addplot[cC, mark=triangle*, line width=2.2pt, mark size=3.4pt] coordinates {(0,5.5) (1,7.0)};
+      \node[cC, font=\scriptsize\bfseries, anchor=east] at (axis cs:-0.06,5.5) {5.5};
+      \node[cC, font=\scriptsize\bfseries, anchor=west] at (axis cs:1.06,7.0) {7.0};
+    \end{groupplot}
+  \end{tikzpicture}
+  \caption{Core knowledge score before and after the lesson, by condition.
+    Thin lines are individual participants and the thick line is the
+    condition mean; the number in each title is the mean gain. The dashed
+    line is the score expected from guessing (3.7).}
+  \Description{Three side-by-side line charts, one per condition, each with
+    four thin before-to-after lines and one thick mean line. C1 rises from
+    5.0 to 6.5, C2 from 5.5 to 11.0, and C3 from 5.5 to 7.0.}
+  \label{fig:slopes}
+\end{figure*}
+
+\subsection{Engagement}
+
+Engagement differed somewhat between conditions. C2 participants read most
+slowly (median 14.6\,s per text box, against 9.0 for C1 and 12.1 for C3)
+and made the most correct measurement predictions (10 of 16, against 6 for
+C1 and 7 for C3). Overall, participants made 23 correct measurement
+predictions out of 48 (48\%). The first two pauses were answered correctly
+more often (8 and 10 of 12) than the last two (3 and 2 of 12), which covered
+combining gates and interference. Only P13 was correct in all four pauses;
+P09, a math-literate participant, was correct in none but still gained 3
+items.
+
+These measures flagged one participant. P01 (C3) spent a median of 1.9\,s
+on each text box, against 5.4--15.6\,s for everyone else, and passed 27 of
+the 38 boxes in under 3\,s. P01 also had the shortest lesson (7.0\,min) and
+answered 13 of the 17 posttest items in under 10\,s; no other participant
+answered more than 7 posttest items that fast. P01's score fell from 5 to 4,
+and both scores were close to the 3.7 expected from guessing. We kept P01 in
+every analysis because we had no exclusion rule set in advance. Without
+P01, the mean gain would be $+3.2$ ($n = 11$) and the C3 mean gain $+2.3$
+($n = 3$), still below C2. The only other participant whose score fell,
+P11 (C1, from 7 to 5), read slowly (median 11.1\,s per box), so that drop
+does not look like rushing.
+
+\section{Discussion}
+\label{sec:discussion}
+
+Participants in all three conditions completed a 16-minute self-paced lesson
+and, on average, answered about three more of the 15 core items correctly
+afterward. That gain is modest but consistent: ten of twelve participants
+improved, and the one participant who dropped by more than one item did not
+appear to rush, so that drop may simply be noise.
+
+Our central hypothesis was that making each turn by hand would help
+learners more than watching it. The data so far point the other way. The
+embodied group gained no more than the 2D group, and the passive headset
+group gained the most, with every C2 participant improving by at least three
+items. With four people per group this is weak evidence, but several
+explanations fit the pattern. First, none of the 21 turns that C3 learners
+made by hand came with a prediction: the four predicted operations, in the
+pauses, played as animations in every condition. The hand-made turns were
+also guided: the axis and direction were shown and the vector could only
+move forward along the arc, so making a turn required attention and motor
+control but little reasoning about where the state would go. In ICAP terms
+these turns were active rather than constructive, and the framework
+predicts smaller benefits for active tasks~\cite{chi2014}. Second, C2
+learners could watch the whole sphere during each turn instead of the tip
+of the vector under their hand, and in the pauses they chose the end state
+from a list of named states rather than moving a vector, which may have
+kept their attention on the states themselves. Third, the C2 group may
+simply have been more engaged: they read more slowly and made more correct
+predictions. Lesson time does not explain the difference, since C2 and C3
+spent similar time in the lesson (medians 16.6 and 16.9\,min). We did not
+measure cognitive load, so we cannot tell these explanations apart. Our null
+result for embodiment resembles that of Johnson-Glenberg et al., who found
+no immediate effect of embodiment on learning~\cite{johnsonglenberg2016},
+although another study reported advantages for gesture-based
+conditions~\cite{johnsonglenberg2017} and a review of immersive VR in STEM
+recommended designing for higher degrees of embodiment~\cite{acevedo2024}.
+
+C2 also gained more than C1. These two conditions differ in display and in
+how the pause questions were answered, so the comparison does not isolate
+the display, but it does not suggest that the headset hurt learning, as
+adding immersion did in other studies~\cite{parong2018,adler2025}. One
+reason may be that our lesson kept the scene simple and the pacing in the
+learner's hands, which may limit the extraneous load that VR can add.
+
+For RQ2, math-literate participants gained somewhat more than novices, in
+line with Zable et al.~\cite{zable2020}, but the largest gains in C2 came
+from novices. Math background was also spread unevenly across conditions,
+so these results neither confirm nor rule out such an effect.
+
+Measurement predictions were least accurate in the last two pauses, on
+combining gates and interference, so those are the topics where more
+practice or more prediction pauses would most likely help.
+
+Finally, the lesson logs proved useful for checking engagement. P01's
+reading times, lesson length and test response times all stood out, and
+without the logs a drop from 5 to 4 would have looked like an ordinary
+result. Studies with self-paced lessons should set a rule in advance for
+flagging rushed participants, based on such logs.
+
+\subsection{Limitations}
+
+This is a small pilot, and its results should be read as descriptive.
+Groups of four cannot support significance tests, and a single participant
+can move a group mean by about an item. No two conditions differ in
+exactly one factor, so differences between conditions cannot be traced to
+the display or to a single interaction. Assignment was not blocked by math
+background, so math background and condition are partly confounded.
+Participants were friends, family and classmates of the authors and the
+sessions were run by an author, which may have affected effort and answers.
+Participants took the same 17 items before and after the lesson, so some of
+the gain may come from seeing the items twice, although this applies equally
+to all conditions. We gave no delayed posttest, so we do not know whether
+the gains last. We dropped the cognitive load and presence measures, so we
+cannot test the mechanisms that CAMIL proposes, and we measured no simulator
+sickness. One C1 session ran on a different computer at a reduced frame
+rate. Finally, the lesson covered single-qubit content only.
+
+\section{Conclusion and Future Work}
+
+We built a self-paced Bloch sphere lesson in three versions that share all
+of their content and differ in display and interaction, and ran it with 12
+participants. Learners in all three conditions improved on QISCIT items,
+and the passive headset group improved most. We found no sign that making
+the gate turns by hand, as an added feature, helps novices learn. This
+matches the view that interactive features do not help learning on their
+own; how they are used in the lesson matters~\cite{camil,makransky2022}. A larger
+study with assignment blocked by math background is needed to test the
+condition differences we observed. Future versions should tie the
+hand-made turns to predictions, since none of the 21 turns C3 learners made
+by hand came with one, so that the embodied learner must decide where the
+state will go rather than follow a guide. They should also vary one factor
+at a time, measure cognitive load, and add a delayed posttest and a
+pre-registered rule for flagging rushed participants. Extending the lesson
+to two qubits would let it address misconceptions about
+entanglement~\cite{kohnle2015}.
+
+\begin{acks}
+\textbf{Use of generative AI.} We used two generative AI tools, both made
+by Anthropic.
+(1)~\emph{Claude Code} (model Claude Opus 5.5), an AI coding assistant that
+reads and writes files in the project. Under our direction it wrote most of
+the code for the lesson app (Unity, C\#), its event logging, the
+knowledge-test web page and the build and data-transfer tools; 18 of the 20
+commits in the repository are marked as co-written by it. It wrote the
+Python scripts that rescore the knowledge tests and compute the descriptive
+statistics in Section~\ref{sec:results}, the code for
+Figure~\ref{fig:slopes} and Tables~\ref{tab:scores}
+and~\ref{tab:conditions-summary}, and chose and cropped the frames from our
+screen recordings used in Figure~\ref{fig:lesson}. It drafted the
+Introduction, Discussion, Limitations and Conclusion, drafted the Method and
+Results from our notes and the logs, and edited the abstract. In Related Work, it edited the section for length and
+clarity after the chat assistant's rewrite.
+(2)~A \emph{Claude chat assistant} (model Claude Sonnet 5.5). It helped us
+search for candidate references, and it rewrote the Related Work section.
+We designed the lesson and the study, tested every build on the headset and
+the laptop, and ran all sessions ourselves. No AI tool was used to collect
+data. We checked every citation against its source, and the rescored test
+results matched the quiz app's own scores in all 24 tests. We reviewed and
+edited all AI-generated text, code and figures, and we take full
+responsibility for the content of this paper.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

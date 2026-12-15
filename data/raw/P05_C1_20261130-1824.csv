@@ -1,0 +1,389 @@
+utc,session_s,lesson_s,participant,condition,stratum,app_version,event,fields
+2026-12-01T01:24:56.301Z,0.003,,P05,1,novice,1.0.0,session_start,source=manual app=1.0.0 unity=6000.6.0f1 platform=LinuxPlayer device=PC
+2026-12-01T01:24:56.421Z,0.124,,P05,1,novice,1.0.0,calibration,source=desktop_fixed eye_height=1.200
+2026-12-01T01:25:04.701Z,8.374,,P05,1,novice,1.0.0,orientation_start,max=120 done_wait=10 input=mouse
+2026-12-01T01:25:08.897Z,12.559,,P05,1,novice,1.0.0,orientation_step,step=select round=1 t=4.20
+2026-12-01T01:25:12.641Z,16.295,,P05,1,novice,1.0.0,orientation_step,step=press round=1 t=7.94
+2026-12-01T01:25:26.611Z,30.244,,P05,1,novice,1.0.0,orientation_grab,round=1 mode=mouse t=21.92
+2026-12-01T01:25:29.735Z,33.365,,P05,1,novice,1.0.0,orientation_step,step=rotate round=1 t=25.04
+2026-12-01T01:25:31.669Z,35.297,,P05,1,novice,1.0.0,frame_rate,fps=17.3 worst_ms=242.2 missed=1035 frames=1036 display_hz=60
+2026-12-01T01:25:39.766Z,43.387,,P05,1,novice,1.0.0,orientation_end,rounds=1 steps=3 t=35.06
+2026-12-01T01:25:39.776Z,43.397,,P05,1,novice,1.0.0,intro_start,
+2026-12-01T01:25:39.802Z,43.423,,P05,1,novice,1.0.0,intro_box,box=foundation
+2026-12-01T01:25:46.481Z,50.097,,P05,1,novice,1.0.0,intro_next,box=foundation seconds=6.7
+2026-12-01T01:25:52.079Z,55.692,,P05,1,novice,1.0.0,intro_box,box=state
+2026-12-01T01:26:21.210Z,84.898,,P05,1,novice,1.0.0,intro_next,box=state seconds=29.2
+2026-12-01T01:26:27.360Z,91.060,,P05,1,novice,1.0.0,intro_box,box=complex
+2026-12-01T01:26:31.621Z,95.327,,P05,1,novice,1.0.0,frame_rate,fps=29.6 worst_ms=69.0 missed=1777 frames=1777 display_hz=60
+2026-12-01T01:26:46.004Z,109.723,,P05,1,novice,1.0.0,intro_next,box=complex seconds=18.7
+2026-12-01T01:26:46.520Z,110.240,,P05,1,novice,1.0.0,intro_box,box=why
+2026-12-01T01:27:31.465Z,155.129,,P05,1,novice,1.0.0,intro_next,box=why seconds=44.9
+2026-12-01T01:27:31.669Z,155.334,,P05,1,novice,1.0.0,frame_rate,fps=29.0 worst_ms=55.2 missed=1740 frames=1740 display_hz=60
+2026-12-01T01:27:44.829Z,168.482,,P05,1,novice,1.0.0,intro_box,box=four
+2026-12-01T01:28:00.381Z,184.026,,P05,1,novice,1.0.0,intro_next,box=four seconds=15.5
+2026-12-01T01:28:04.108Z,187.752,,P05,1,novice,1.0.0,intro_box,box=notfree
+2026-12-01T01:28:23.959Z,207.595,,P05,1,novice,1.0.0,intro_next,box=notfree seconds=19.8
+2026-12-01T01:28:31.717Z,215.350,,P05,1,novice,1.0.0,frame_rate,fps=28.4 worst_ms=47.6 missed=1702 frames=1702 display_hz=60
+2026-12-01T01:28:37.021Z,220.653,,P05,1,novice,1.0.0,intro_box,box=bloch
+2026-12-01T01:29:04.058Z,247.681,,P05,1,novice,1.0.0,intro_next,box=bloch seconds=27.0
+2026-12-01T01:29:08.109Z,251.731,,P05,1,novice,1.0.0,intro_box,box=globe
+2026-12-01T01:29:21.646Z,265.263,,P05,1,novice,1.0.0,intro_next,box=globe seconds=13.5
+2026-12-01T01:29:31.749Z,275.363,,P05,1,novice,1.0.0,frame_rate,fps=19.1 worst_ms=120.1 missed=1149 frames=1149 display_hz=60
+2026-12-01T01:29:35.992Z,279.605,,P05,1,novice,1.0.0,intro_box,box=turns
+2026-12-01T01:29:58.302Z,301.909,,P05,1,novice,1.0.0,intro_next,box=turns seconds=22.3
+2026-12-01T01:30:00.065Z,303.671,,P05,1,novice,1.0.0,intro_end,seconds=260.3
+2026-12-01T01:30:00.916Z,304.522,0.000,P05,1,novice,1.0.0,lesson_start,clip=Placeholder Narration duration=915.0
+2026-12-01T01:30:00.955Z,304.561,0.039,P05,1,novice,1.0.0,segment_start,segment=qubit_on_sphere scheduled=0.000
+2026-12-01T01:30:03.027Z,306.633,2.106,P05,1,novice,1.0.0,box_shown,box=1 scheduled=2.100
+2026-12-01T01:30:20.480Z,324.080,2.106,P05,1,novice,1.0.0,box_next,box=1 on_box=17.447
+2026-12-01T01:30:20.485Z,324.086,18.700,P05,1,novice,1.0.0,box_shown,box=2 scheduled=18.700
+2026-12-01T01:30:31.799Z,335.396,18.700,P05,1,novice,1.0.0,frame_rate,fps=21.2 worst_ms=75.5 missed=1272 frames=1272 display_hz=60
+2026-12-01T01:30:51.124Z,354.716,18.700,P05,1,novice,1.0.0,box_next,box=2 on_box=30.636
+2026-12-01T01:30:56.593Z,360.184,40.100,P05,1,novice,1.0.0,step_next,step=turn_Ry(180) in_step=5.467
+2026-12-01T01:30:56.607Z,360.198,43.600,P05,1,novice,1.0.0,box_shown,box=3 scheduled=43.600
+2026-12-01T01:31:07.798Z,371.386,43.600,P05,1,novice,1.0.0,box_next,box=3 on_box=11.202
+2026-12-01T01:31:07.807Z,371.395,56.300,P05,1,novice,1.0.0,box_shown,box=4 scheduled=56.300
+2026-12-01T01:31:21.426Z,385.010,56.300,P05,1,novice,1.0.0,box_next,box=4 on_box=13.624
+2026-12-01T01:31:21.432Z,385.015,78.100,P05,1,novice,1.0.0,box_shown,box=5 scheduled=78.100
+2026-12-01T01:31:31.842Z,395.423,78.100,P05,1,novice,1.0.0,frame_rate,fps=23.8 worst_ms=48.6 missed=1429 frames=1429 display_hz=60
+2026-12-01T01:31:36.757Z,400.336,78.100,P05,1,novice,1.0.0,box_next,box=5 on_box=15.326
+2026-12-01T01:31:36.761Z,400.340,96.000,P05,1,novice,1.0.0,box_shown,box=6 scheduled=96.000
+2026-12-01T01:31:46.095Z,409.672,96.000,P05,1,novice,1.0.0,box_next,box=6 on_box=9.336
+2026-12-01T01:31:47.207Z,410.783,108.504,P05,1,novice,1.0.0,box_shown,box=7 scheduled=108.500
+2026-12-01T01:32:11.351Z,434.921,108.504,P05,1,novice,1.0.0,box_next,box=7 on_box=24.137
+2026-12-01T01:32:19.506Z,443.073,122.500,P05,1,novice,1.0.0,step_next,step=turn_Rz(90) in_step=8.152
+2026-12-01T01:32:24.234Z,447.800,126.000,P05,1,novice,1.0.0,step_next,step=turn_Rz(90) in_step=4.726
+2026-12-01T01:32:29.601Z,453.182,129.500,P05,1,novice,1.0.0,step_next,step=turn_Rz(90) in_step=5.382
+2026-12-01T01:32:29.616Z,453.197,133.000,P05,1,novice,1.0.0,box_shown,box=8 scheduled=133.000
+2026-12-01T01:32:31.864Z,455.463,133.000,P05,1,novice,1.0.0,frame_rate,fps=24.0 worst_ms=49.7 missed=1438 frames=1438 display_hz=60
+2026-12-01T01:32:44.862Z,468.505,133.000,P05,1,novice,1.0.0,box_next,box=8 on_box=15.323
+2026-12-01T01:32:45.995Z,469.639,153.322,P05,1,novice,1.0.0,box_shown,box=9 scheduled=153.300
+2026-12-01T01:32:54.303Z,477.956,153.322,P05,1,novice,1.0.0,box_next,box=9 on_box=8.316
+2026-12-01T01:32:54.315Z,477.968,166.000,P05,1,novice,1.0.0,pause_onset,pause=1 task=pause1 scheduled=166.000
+2026-12-01T01:33:13.146Z,496.862,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:33:16.087Z,499.808,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:33:16.315Z,500.036,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:33:16.323Z,500.044,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=1.1
+2026-12-01T01:33:18.856Z,502.581,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:33:31.764Z,515.499,166.000,P05,1,novice,1.0.0,frame_rate,fps=22.8 worst_ms=51.0 missed=1366 frames=1366 display_hz=60
+2026-12-01T01:33:42.286Z,526.014,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:33:42.293Z,526.022,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=0.6
+2026-12-01T01:33:42.694Z,526.423,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:33:42.833Z,526.562,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:33:42.837Z,526.566,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=0.6
+2026-12-01T01:33:45.699Z,529.426,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=-i
+2026-12-01T01:33:46.110Z,529.837,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:34:07.402Z,551.128,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=0.7
+2026-12-01T01:34:07.715Z,551.442,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:34:07.850Z,551.577,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:34:07.854Z,551.581,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=0.7
+2026-12-01T01:34:09.313Z,553.040,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=0
+2026-12-01T01:34:09.590Z,553.317,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:34:09.777Z,553.504,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=0
+2026-12-01T01:34:09.781Z,553.508,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=76.5
+2026-12-01T01:34:11.744Z,555.471,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:34:11.883Z,555.610,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=0
+2026-12-01T01:34:11.887Z,555.614,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=79.1
+2026-12-01T01:34:14.811Z,558.539,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:34:15.038Z,558.766,166.000,P05,1,novice,1.0.0,grab_start,pause=1 mode=mouse
+2026-12-01T01:34:15.175Z,558.903,166.000,P05,1,novice,1.0.0,placement_snap,pause=1 state=+
+2026-12-01T01:34:15.179Z,558.907,166.000,P05,1,novice,1.0.0,grab_end,pause=1 error=0.5
+2026-12-01T01:34:17.263Z,560.992,166.000,P05,1,novice,1.0.0,placement_locked,pause=1 x=0.999 y=0.030 z=0.009 error=0.5 correct=1 near=+ moved=1 rt=82.987
+2026-12-01T01:34:28.012Z,571.743,166.000,P05,1,novice,1.0.0,prediction_select,pause=1 choice=50
+2026-12-01T01:34:31.782Z,575.514,166.000,P05,1,novice,1.0.0,frame_rate,fps=22.2 worst_ms=51.4 missed=1331 frames=1331 display_hz=60
+2026-12-01T01:34:32.582Z,576.315,166.000,P05,1,novice,1.0.0,prediction_response,pause=1 answer=50 rt=98.313
+2026-12-01T01:34:37.096Z,580.830,166.000,P05,1,novice,1.0.0,gate_press,pause=1 rt=102.827
+2026-12-01T01:34:40.118Z,583.852,166.000,P05,1,novice,1.0.0,feedback_shown,pause=1 type=correct id=correct place_type=correct place_id=correct rt=105.894
+2026-12-01T01:35:01.123Z,604.856,166.000,P05,1,novice,1.0.0,pause_next,pause=1 in_pause=126.900
+2026-12-01T01:35:01.132Z,604.864,226.000,P05,1,novice,1.0.0,pause_offset,pause=1 scheduled=226.000
+2026-12-01T01:35:01.133Z,604.866,226.000,P05,1,novice,1.0.0,segment_start,segment=gates_are_turns scheduled=226.000
+2026-12-01T01:35:02.160Z,605.893,227.036,P05,1,novice,1.0.0,box_shown,box=10 scheduled=227.000
+2026-12-01T01:35:31.812Z,635.549,227.036,P05,1,novice,1.0.0,frame_rate,fps=23.3 worst_ms=59.7 missed=1398 frames=1398 display_hz=60
+2026-12-01T01:35:43.716Z,647.455,227.036,P05,1,novice,1.0.0,box_next,box=10 on_box=41.563
+2026-12-01T01:35:43.720Z,647.459,246.200,P05,1,novice,1.0.0,box_shown,box=11 scheduled=246.200
+2026-12-01T01:35:56.931Z,660.673,246.200,P05,1,novice,1.0.0,box_next,box=11 on_box=13.218
+2026-12-01T01:36:06.206Z,669.950,254.500,P05,1,novice,1.0.0,step_next,step=turn_Z in_step=9.277
+2026-12-01T01:36:06.219Z,669.963,258.000,P05,1,novice,1.0.0,box_shown,box=12 scheduled=258.000
+2026-12-01T01:36:23.530Z,687.278,258.000,P05,1,novice,1.0.0,box_next,box=12 on_box=17.328
+2026-12-01T01:36:24.642Z,688.391,280.501,P05,1,novice,1.0.0,box_shown,box=13 scheduled=280.500
+2026-12-01T01:36:31.837Z,695.587,280.501,P05,1,novice,1.0.0,frame_rate,fps=23.7 worst_ms=54.1 missed=1423 frames=1423 display_hz=60
+2026-12-01T01:36:53.841Z,717.575,280.501,P05,1,novice,1.0.0,box_next,box=13 on_box=29.184
+2026-12-01T01:36:53.850Z,717.584,298.000,P05,1,novice,1.0.0,box_shown,box=14 scheduled=298.000
+2026-12-01T01:37:04.486Z,728.200,298.000,P05,1,novice,1.0.0,box_next,box=14 on_box=10.625
+2026-12-01T01:37:12.802Z,736.503,309.800,P05,1,novice,1.0.0,step_next,step=turn_S in_step=8.303
+2026-12-01T01:37:12.806Z,736.508,313.300,P05,1,novice,1.0.0,box_shown,box=15 scheduled=313.300
+2026-12-01T01:37:24.715Z,748.404,313.300,P05,1,novice,1.0.0,box_next,box=15 on_box=11.900
+2026-12-01T01:37:25.840Z,749.528,327.116,P05,1,novice,1.0.0,box_shown,box=16 scheduled=327.100
+2026-12-01T01:37:31.941Z,755.624,327.116,P05,1,novice,1.0.0,frame_rate,fps=23.8 worst_ms=47.1 missed=1430 frames=1430 display_hz=60
+2026-12-01T01:37:46.007Z,769.682,327.116,P05,1,novice,1.0.0,box_next,box=16 on_box=20.154
+2026-12-01T01:37:53.106Z,776.777,339.300,P05,1,novice,1.0.0,step_next,step=turn_X in_step=7.096
+2026-12-01T01:37:53.112Z,776.784,342.800,P05,1,novice,1.0.0,box_shown,box=17 scheduled=342.800
+2026-12-01T01:38:08.867Z,792.533,342.800,P05,1,novice,1.0.0,box_next,box=17 on_box=15.756
+2026-12-01T01:38:08.880Z,792.546,360.300,P05,1,novice,1.0.0,box_shown,box=18 scheduled=360.300
+2026-12-01T01:38:17.798Z,801.461,360.300,P05,1,novice,1.0.0,box_next,box=18 on_box=8.928
+2026-12-01T01:38:23.261Z,806.923,373.000,P05,1,novice,1.0.0,step_next,step=turn_Y in_step=5.462
+2026-12-01T01:38:23.276Z,806.939,376.500,P05,1,novice,1.0.0,box_shown,box=19 scheduled=376.500
+2026-12-01T01:38:31.980Z,815.641,376.500,P05,1,novice,1.0.0,frame_rate,fps=23.8 worst_ms=52.5 missed=1431 frames=1431 display_hz=60
+2026-12-01T01:38:37.825Z,821.485,376.500,P05,1,novice,1.0.0,box_next,box=19 on_box=14.562
+2026-12-01T01:38:45.925Z,829.584,394.800,P05,1,novice,1.0.0,step_next,step=turn_H in_step=8.099
+2026-12-01T01:38:45.928Z,829.587,398.300,P05,1,novice,1.0.0,box_shown,box=20 scheduled=398.300
+2026-12-01T01:39:07.868Z,851.532,398.300,P05,1,novice,1.0.0,box_next,box=20 on_box=21.948
+2026-12-01T01:39:19.727Z,863.395,417.900,P05,1,novice,1.0.0,step_next,step=turn_S in_step=11.863
+2026-12-01T01:39:19.740Z,863.408,421.400,P05,1,novice,1.0.0,box_shown,box=21 scheduled=421.400
+2026-12-01T01:39:25.090Z,868.760,421.400,P05,1,novice,1.0.0,box_next,box=21 on_box=5.365
+2026-12-01T01:39:25.097Z,868.767,430.000,P05,1,novice,1.0.0,pause_onset,pause=2 task=pause2 scheduled=430.000
+2026-12-01T01:39:31.970Z,875.642,430.000,P05,1,novice,1.0.0,frame_rate,fps=23.8 worst_ms=49.1 missed=1427 frames=1427 display_hz=60
+2026-12-01T01:39:39.732Z,883.406,430.000,P05,1,novice,1.0.0,grab_start,pause=2 mode=mouse
+2026-12-01T01:39:42.186Z,885.860,430.000,P05,1,novice,1.0.0,grab_end,pause=2 error=129.2
+2026-12-01T01:39:44.271Z,887.946,430.000,P05,1,novice,1.0.0,placement_locked,pause=2 x=0.632 y=0.659 z=0.408 error=129.2 correct=0 near=none moved=1 rt=19.137
+2026-12-01T01:39:46.823Z,890.499,430.000,P05,1,novice,1.0.0,prediction_select,pause=2 choice=50
+2026-12-01T01:39:48.047Z,891.722,430.000,P05,1,novice,1.0.0,prediction_response,pause=2 answer=50 rt=22.917
+2026-12-01T01:39:55.414Z,899.091,430.000,P05,1,novice,1.0.0,gate_press,pause=2 rt=30.287
+2026-12-01T01:39:58.429Z,902.107,430.000,P05,1,novice,1.0.0,feedback_shown,pause=2 type=correct id=correct place_type=generic_incorrect place_id=generic_incorrect rt=33.347
+2026-12-01T01:40:03.921Z,907.599,430.000,P05,1,novice,1.0.0,pause_next,pause=2 in_pause=38.839
+2026-12-01T01:40:03.937Z,907.616,490.000,P05,1,novice,1.0.0,pause_offset,pause=2 scheduled=490.000
+2026-12-01T01:40:03.939Z,907.618,490.000,P05,1,novice,1.0.0,segment_start,segment=undo_and_combine scheduled=490.000
+2026-12-01T01:40:06.068Z,909.747,492.128,P05,1,novice,1.0.0,box_shown,box=22 scheduled=492.100
+2026-12-01T01:40:17.304Z,920.984,492.128,P05,1,novice,1.0.0,box_next,box=22 on_box=11.237
+2026-12-01T01:40:22.649Z,926.330,505.200,P05,1,novice,1.0.0,step_next,step=turn_X in_step=5.336
+2026-12-01T01:40:29.722Z,933.404,508.700,P05,1,novice,1.0.0,step_next,step=turn_X in_step=7.084
+2026-12-01T01:40:29.730Z,933.411,512.200,P05,1,novice,1.0.0,box_shown,box=23 scheduled=512.200
+2026-12-01T01:40:31.978Z,935.659,512.200,P05,1,novice,1.0.0,frame_rate,fps=23.2 worst_ms=58.1 missed=1391 frames=1391 display_hz=60
+2026-12-01T01:40:35.980Z,939.663,512.200,P05,1,novice,1.0.0,box_next,box=23 on_box=6.259
+2026-12-01T01:40:37.096Z,940.779,521.614,P05,1,novice,1.0.0,box_shown,box=24 scheduled=521.600
+2026-12-01T01:40:42.167Z,945.849,521.614,P05,1,novice,1.0.0,box_next,box=24 on_box=5.070
+2026-12-01T01:40:46.908Z,950.591,528.600,P05,1,novice,1.0.0,step_next,step=turn_S in_step=4.742
+2026-12-01T01:40:51.282Z,954.965,532.100,P05,1,novice,1.0.0,step_next,step=turn_S in_step=4.374
+2026-12-01T01:40:55.521Z,959.205,535.600,P05,1,novice,1.0.0,step_next,step=turn_S in_step=4.240
+2026-12-01T01:40:59.439Z,963.123,539.100,P05,1,novice,1.0.0,step_next,step=turn_S in_step=3.918
+2026-12-01T01:40:59.451Z,963.135,542.600,P05,1,novice,1.0.0,box_shown,box=25 scheduled=542.600
+2026-12-01T01:41:13.699Z,977.384,542.600,P05,1,novice,1.0.0,box_next,box=25 on_box=14.261
+2026-12-01T01:41:14.850Z,978.535,558.532,P05,1,novice,1.0.0,box_shown,box=26 scheduled=558.500
+2026-12-01T01:41:19.497Z,983.182,558.532,P05,1,novice,1.0.0,box_next,box=26 on_box=4.647
+2026-12-01T01:41:23.453Z,987.138,563.800,P05,1,novice,1.0.0,step_next,step=turn_H in_step=3.956
+2026-12-01T01:41:27.444Z,991.130,567.300,P05,1,novice,1.0.0,step_next,step=turn_H in_step=3.992
+2026-12-01T01:41:27.454Z,991.139,570.800,P05,1,novice,1.0.0,box_shown,box=27 scheduled=570.800
+2026-12-01T01:41:32.000Z,995.685,570.800,P05,1,novice,1.0.0,frame_rate,fps=23.9 worst_ms=47.2 missed=1437 frames=1437 display_hz=60
+2026-12-01T01:41:35.824Z,999.509,570.800,P05,1,novice,1.0.0,box_next,box=27 on_box=8.379
+2026-12-01T01:41:40.139Z,1003.824,584.800,P05,1,novice,1.0.0,step_next,step=turn_H in_step=4.315
+2026-12-01T01:41:44.329Z,1008.014,588.300,P05,1,novice,1.0.0,step_next,step=turn_Z in_step=4.190
+2026-12-01T01:41:44.342Z,1008.028,591.800,P05,1,novice,1.0.0,box_shown,box=28 scheduled=591.800
+2026-12-01T01:41:53.981Z,1017.666,591.800,P05,1,novice,1.0.0,box_next,box=28 on_box=9.652
+2026-12-01T01:41:53.994Z,1017.680,608.000,P05,1,novice,1.0.0,pause_onset,pause=3 task=pause3 scheduled=608.000
+2026-12-01T01:42:00.929Z,1024.615,608.000,P05,1,novice,1.0.0,placement_snap,pause=3 state=0
+2026-12-01T01:42:08.483Z,1032.169,608.000,P05,1,novice,1.0.0,grab_start,pause=3 mode=mouse
+2026-12-01T01:42:08.620Z,1032.306,608.000,P05,1,novice,1.0.0,placement_snap,pause=3 state=0
+2026-12-01T01:42:08.629Z,1032.315,608.000,P05,1,novice,1.0.0,grab_end,pause=3 error=165.8
+2026-12-01T01:42:09.612Z,1033.298,608.000,P05,1,novice,1.0.0,grab_start,pause=3 mode=mouse
+2026-12-01T01:42:10.748Z,1034.434,608.000,P05,1,novice,1.0.0,placement_snap,pause=3 state=0
+2026-12-01T01:42:10.755Z,1034.441,608.000,P05,1,novice,1.0.0,grab_end,pause=3 error=165.8
+2026-12-01T01:42:15.426Z,1039.112,608.000,P05,1,novice,1.0.0,grab_start,pause=3 mode=mouse
+2026-12-01T01:42:22.806Z,1046.492,608.000,P05,1,novice,1.0.0,grab_end,pause=3 error=89.1
+2026-12-01T01:42:22.990Z,1046.676,608.000,P05,1,novice,1.0.0,grab_start,pause=3 mode=mouse
+2026-12-01T01:42:23.169Z,1046.855,608.000,P05,1,novice,1.0.0,placement_snap,pause=3 state=+
+2026-12-01T01:42:23.173Z,1046.859,608.000,P05,1,novice,1.0.0,grab_end,pause=3 error=89.1
+2026-12-01T01:42:24.339Z,1048.025,608.000,P05,1,novice,1.0.0,placement_locked,pause=3 x=1.000 y=-0.026 z=-0.016 error=89.1 correct=0 near=+ moved=1 rt=30.312
+2026-12-01T01:42:26.285Z,1049.971,608.000,P05,1,novice,1.0.0,prediction_select,pause=3 choice=50
+2026-12-01T01:42:27.304Z,1050.990,608.000,P05,1,novice,1.0.0,prediction_response,pause=3 answer=50 rt=33.270
+2026-12-01T01:42:29.938Z,1053.624,608.000,P05,1,novice,1.0.0,gate_press,pause=3 rt=35.913
+2026-12-01T01:42:32.033Z,1055.719,608.000,P05,1,novice,1.0.0,frame_rate,fps=22.9 worst_ms=53.2 missed=1374 frames=1374 display_hz=60
+2026-12-01T01:42:32.958Z,1056.644,608.000,P05,1,novice,1.0.0,feedback_shown,pause=3 type=misconception id=h_always_creates_superposition place_type=misconception place_id=h_undoes_z rt=38.978
+2026-12-01T01:42:46.414Z,1070.100,608.000,P05,1,novice,1.0.0,pause_next,pause=3 in_pause=52.433
+2026-12-01T01:42:46.422Z,1070.108,668.000,P05,1,novice,1.0.0,pause_offset,pause=3 scheduled=668.000
+2026-12-01T01:42:46.423Z,1070.109,668.000,P05,1,novice,1.0.0,segment_start,segment=measurement scheduled=668.000
+2026-12-01T01:42:47.435Z,1071.121,669.004,P05,1,novice,1.0.0,box_shown,box=29 scheduled=669.000
+2026-12-01T01:43:04.580Z,1088.266,669.004,P05,1,novice,1.0.0,box_next,box=29 on_box=17.145
+2026-12-01T01:43:04.588Z,1088.274,698.600,P05,1,novice,1.0.0,box_shown,box=30 scheduled=698.600
+2026-12-01T01:43:16.992Z,1100.676,698.600,P05,1,novice,1.0.0,box_next,box=30 on_box=12.410
+2026-12-01T01:43:18.117Z,1101.801,715.412,P05,1,novice,1.0.0,box_shown,box=31 scheduled=715.400
+2026-12-01T01:43:22.298Z,1105.980,715.412,P05,1,novice,1.0.0,box_next,box=31 on_box=4.179
+2026-12-01T01:43:27.956Z,1111.637,720.700,P05,1,novice,1.0.0,step_next,step=turn_H in_step=5.652
+2026-12-01T01:43:27.959Z,1111.640,724.200,P05,1,novice,1.0.0,box_shown,box=32 scheduled=724.200
+2026-12-01T01:43:32.074Z,1115.754,724.200,P05,1,novice,1.0.0,frame_rate,fps=23.6 worst_ms=49.9 missed=1414 frames=1414 display_hz=60
+2026-12-01T01:43:42.492Z,1126.170,724.200,P05,1,novice,1.0.0,box_next,box=32 on_box=14.538
+2026-12-01T01:43:55.021Z,1138.696,743.400,P05,1,novice,1.0.0,step_next,step=measure_demo in_step=12.526
+2026-12-01T01:43:55.029Z,1138.704,753.400,P05,1,novice,1.0.0,box_shown,box=33 scheduled=753.400
+2026-12-01T01:44:04.427Z,1148.100,753.400,P05,1,novice,1.0.0,box_next,box=33 on_box=9.404
+2026-12-01T01:44:04.976Z,1148.648,764.036,P05,1,novice,1.0.0,box_shown,box=34 scheduled=764.000
+2026-12-01T01:44:27.800Z,1171.468,764.036,P05,1,novice,1.0.0,box_next,box=34 on_box=22.820
+2026-12-01T01:44:27.807Z,1171.475,785.800,P05,1,novice,1.0.0,box_shown,box=35 scheduled=785.800
+2026-12-01T01:44:32.090Z,1175.758,785.800,P05,1,novice,1.0.0,frame_rate,fps=23.5 worst_ms=50.4 missed=1408 frames=1408 display_hz=60
+2026-12-01T01:44:42.743Z,1186.409,785.800,P05,1,novice,1.0.0,box_next,box=35 on_box=14.941
+2026-12-01T01:44:42.751Z,1186.417,807.200,P05,1,novice,1.0.0,box_shown,box=36 scheduled=807.200
+2026-12-01T01:44:52.725Z,1196.389,807.200,P05,1,novice,1.0.0,box_next,box=36 on_box=9.980
+2026-12-01T01:44:52.735Z,1196.399,820.300,P05,1,novice,1.0.0,box_shown,box=37 scheduled=820.300
+2026-12-01T01:45:08.105Z,1211.767,820.300,P05,1,novice,1.0.0,box_next,box=37 on_box=15.378
+2026-12-01T01:45:09.240Z,1212.901,843.231,P05,1,novice,1.0.0,box_shown,box=38 scheduled=843.200
+2026-12-01T01:45:16.000Z,1219.661,843.231,P05,1,novice,1.0.0,box_next,box=38 on_box=6.760
+2026-12-01T01:45:16.013Z,1219.674,855.000,P05,1,novice,1.0.0,pause_onset,pause=4 task=pause4 scheduled=855.000
+2026-12-01T01:45:24.931Z,1228.591,855.000,P05,1,novice,1.0.0,grab_start,pause=4 mode=mouse
+2026-12-01T01:45:28.812Z,1232.471,855.000,P05,1,novice,1.0.0,grab_end,pause=4 error=2.3
+2026-12-01T01:45:30.550Z,1234.209,855.000,P05,1,novice,1.0.0,placement_locked,pause=4 x=0.885 y=0.017 z=0.465 error=2.3 correct=1 near=+ moved=1 rt=14.502
+2026-12-01T01:45:32.144Z,1235.803,855.000,P05,1,novice,1.0.0,frame_rate,fps=23.0 worst_ms=53.6 missed=1384 frames=1384 display_hz=60
+2026-12-01T01:45:39.930Z,1243.588,855.000,P05,1,novice,1.0.0,prediction_select,pause=4 choice=67
+2026-12-01T01:45:41.080Z,1244.737,855.000,P05,1,novice,1.0.0,prediction_response,pause=4 answer=67 rt=25.031
+2026-12-01T01:45:43.016Z,1246.673,855.000,P05,1,novice,1.0.0,gate_press,pause=4 rt=26.964
+2026-12-01T01:45:46.051Z,1249.709,855.000,P05,1,novice,1.0.0,measurement_demo,pause=4 shots=100 seed=57
+2026-12-01T01:45:55.660Z,1259.316,855.000,P05,1,novice,1.0.0,feedback_shown,pause=4 type=misconception id=probability_linear_in_angle place_type=correct place_id=correct rt=39.655
+2026-12-01T01:46:02.449Z,1266.104,855.000,P05,1,novice,1.0.0,pause_next,pause=4 in_pause=46.443
+2026-12-01T01:46:02.462Z,1266.118,915.000,P05,1,novice,1.0.0,pause_offset,pause=4 scheduled=915.000
+2026-12-01T01:46:02.469Z,1266.124,915.000,P05,1,novice,1.0.0,lesson_end,max_late_ms=38.6 paused_s=264.615 steps_s=681.091 boxes=38 steps=22
+2026-12-01T01:46:02.472Z,1266.127,,P05,1,novice,1.0.0,session_end,status=completed events=230
+2026-12-01T01:01:15.221Z,,,P05,1,novice,quiz-1.0,quiz_start,phase=pre items=17 instrument=QISCIT-v1.0-17
+2026-12-01T01:05:01.249Z,,,P05,1,novice,quiz-1.0,quiz_item,item=5 shown=1
+2026-12-01T01:05:20.883Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=5
+2026-12-01T01:06:06.143Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=5
+2026-12-01T01:06:21.572Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=5
+2026-12-01T01:06:28.063Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=5
+2026-12-01T01:06:34.305Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=5 choice=B
+2026-12-01T01:06:38.405Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=5 choice=C
+2026-12-01T01:06:39.287Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=98.0
+2026-12-01T01:06:39.298Z,,,P05,1,novice,quiz-1.0,quiz_item,item=6 shown=1
+2026-12-01T01:07:07.475Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=6
+2026-12-01T01:07:17.274Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=6
+2026-12-01T01:07:23.605Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=6 choice=B
+2026-12-01T01:07:25.248Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=6 choice=B correct=0 seconds=46.0
+2026-12-01T01:07:25.258Z,,,P05,1,novice,quiz-1.0,quiz_item,item=8 shown=1
+2026-12-01T01:07:47.768Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=8
+2026-12-01T01:08:03.672Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=8
+2026-12-01T01:08:06.204Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=8
+2026-12-01T01:08:19.227Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=8
+2026-12-01T01:08:24.621Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=8 choice=C
+2026-12-01T01:08:25.483Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=8 choice=C correct=1 seconds=60.2
+2026-12-01T01:08:25.493Z,,,P05,1,novice,quiz-1.0,quiz_item,item=9 shown=1
+2026-12-01T01:08:35.976Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=9 choice=D
+2026-12-01T01:08:36.184Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:08:42.146Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:09:21.406Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:10:09.742Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:10:16.798Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:10:30.081Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:10:30.826Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=9 choice=C
+2026-12-01T01:10:31.975Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=9 choice=C correct=0 seconds=126.5
+2026-12-01T01:10:31.985Z,,,P05,1,novice,quiz-1.0,quiz_item,item=10 shown=1
+2026-12-01T01:10:37.315Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=10
+2026-12-01T01:11:05.387Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=10
+2026-12-01T01:11:15.201Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=10
+2026-12-01T01:11:38.499Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=10
+2026-12-01T01:11:43.474Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=10 choice=D
+2026-12-01T01:11:45.441Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=10 choice=A
+2026-12-01T01:11:53.553Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=10 choice=A correct=0 seconds=81.6
+2026-12-01T01:11:53.563Z,,,P05,1,novice,quiz-1.0,quiz_item,item=15 shown=1
+2026-12-01T01:12:04.768Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=15
+2026-12-01T01:12:17.807Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=15
+2026-12-01T01:12:24.668Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=15 choice=A
+2026-12-01T01:12:26.007Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=15 choice=A correct=1 seconds=32.4
+2026-12-01T01:12:26.018Z,,,P05,1,novice,quiz-1.0,quiz_item,item=17 shown=1
+2026-12-01T01:12:31.565Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=17
+2026-12-01T01:12:47.074Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=17
+2026-12-01T01:12:54.473Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=17
+2026-12-01T01:13:07.842Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=17
+2026-12-01T01:13:15.737Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=17 choice=D
+2026-12-01T01:13:16.771Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=17 choice=D correct=0 seconds=50.8
+2026-12-01T01:13:16.781Z,,,P05,1,novice,quiz-1.0,quiz_item,item=19 shown=1
+2026-12-01T01:13:22.467Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=19
+2026-12-01T01:13:33.739Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=19
+2026-12-01T01:13:36.982Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=19 choice=D
+2026-12-01T01:13:37.958Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=19 choice=D correct=0 seconds=21.2
+2026-12-01T01:13:37.966Z,,,P05,1,novice,quiz-1.0,quiz_item,item=20 shown=1
+2026-12-01T01:13:50.826Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=20
+2026-12-01T01:14:28.054Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=20
+2026-12-01T01:14:34.386Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=20
+2026-12-01T01:14:48.608Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=20
+2026-12-01T01:14:49.669Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=20 choice=D
+2026-12-01T01:14:50.380Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=20 choice=D correct=1 seconds=72.4
+2026-12-01T01:14:50.390Z,,,P05,1,novice,quiz-1.0,quiz_item,item=21 shown=1
+2026-12-01T01:15:05.612Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=21 choice=D
+2026-12-01T01:15:06.879Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=21 choice=D correct=0 seconds=16.5
+2026-12-01T01:15:06.889Z,,,P05,1,novice,quiz-1.0,quiz_item,item=22 shown=1
+2026-12-01T01:15:24.657Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=22 choice=D
+2026-12-01T01:15:25.637Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=22 choice=D correct=0 seconds=18.7
+2026-12-01T01:15:25.649Z,,,P05,1,novice,quiz-1.0,quiz_item,item=23 shown=1
+2026-12-01T01:15:37.321Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=23 choice=A
+2026-12-01T01:15:37.982Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=23 choice=A correct=0 seconds=12.3
+2026-12-01T01:15:37.994Z,,,P05,1,novice,quiz-1.0,quiz_item,item=24 shown=1
+2026-12-01T01:15:41.855Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=24
+2026-12-01T01:15:56.173Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=24
+2026-12-01T01:15:59.120Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=24 choice=C
+2026-12-01T01:16:00.012Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=24 choice=C correct=0 seconds=22.0
+2026-12-01T01:16:00.022Z,,,P05,1,novice,quiz-1.0,quiz_item,item=26 shown=1
+2026-12-01T01:16:14.108Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=26 choice=A
+2026-12-01T01:16:15.565Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=26 choice=A correct=0 seconds=15.5
+2026-12-01T01:16:15.575Z,,,P05,1,novice,quiz-1.0,quiz_item,item=24 shown=1
+2026-12-01T01:16:20.319Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=24 choice=C correct=0 seconds=4.7
+2026-12-01T01:16:20.339Z,,,P05,1,novice,quiz-1.0,quiz_item,item=26 shown=1
+2026-12-01T01:16:21.386Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=26 choice=A correct=0 seconds=1.0
+2026-12-01T01:16:21.396Z,,,P05,1,novice,quiz-1.0,quiz_item,item=28 shown=1
+2026-12-01T01:16:25.778Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=28 choice=C
+2026-12-01T01:16:26.300Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=28 choice=C correct=0 seconds=4.9
+2026-12-01T01:16:26.310Z,,,P05,1,novice,quiz-1.0,quiz_item,item=30 shown=1
+2026-12-01T01:16:31.418Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=30 choice=D
+2026-12-01T01:16:32.290Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=30 choice=C
+2026-12-01T01:16:32.972Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=30 choice=C correct=1 seconds=6.7
+2026-12-01T01:16:32.982Z,,,P05,1,novice,quiz-1.0,quiz_item,item=31 shown=1
+2026-12-01T01:16:44.630Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=31 choice=A
+2026-12-01T01:16:45.651Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=31
+2026-12-01T01:17:09.963Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=31
+2026-12-01T01:17:12.204Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=31 choice=A correct=0 seconds=39.2
+2026-12-01T01:17:12.222Z,,,P05,1,novice,quiz-1.0,quiz_end,phase=pre score=5/17 core=5/15 stretch=0/2 seconds=957.0 answered=17
+2026-12-01T01:46:37.989Z,,,P05,1,novice,quiz-1.0,quiz_start,phase=post items=17 instrument=QISCIT-v1.0-17
+2026-12-01T01:46:53.606Z,,,P05,1,novice,quiz-1.0,quiz_item,item=5 shown=1
+2026-12-01T01:47:08.707Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=5 choice=C
+2026-12-01T01:47:11.374Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=17.8
+2026-12-01T01:47:11.392Z,,,P05,1,novice,quiz-1.0,quiz_item,item=6 shown=1
+2026-12-01T01:47:43.611Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=6 choice=A
+2026-12-01T01:47:46.545Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=6 choice=A correct=1 seconds=35.2
+2026-12-01T01:47:46.554Z,,,P05,1,novice,quiz-1.0,quiz_item,item=8 shown=1
+2026-12-01T01:47:56.051Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=8 choice=C
+2026-12-01T01:48:15.372Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=8 choice=C correct=1 seconds=28.8
+2026-12-01T01:48:15.381Z,,,P05,1,novice,quiz-1.0,quiz_item,item=9 shown=1
+2026-12-01T01:48:48.163Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=9 choice=C
+2026-12-01T01:48:50.695Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:49:05.620Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:49:16.884Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=9 choice=C correct=0 seconds=61.5
+2026-12-01T01:49:16.893Z,,,P05,1,novice,quiz-1.0,quiz_item,item=10 shown=1
+2026-12-01T01:49:20.484Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=10 choice=A
+2026-12-01T01:49:29.408Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=10 choice=C
+2026-12-01T01:49:31.187Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=14.3
+2026-12-01T01:49:31.195Z,,,P05,1,novice,quiz-1.0,quiz_item,item=15 shown=1
+2026-12-01T01:49:40.348Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=15
+2026-12-01T01:49:48.539Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=15
+2026-12-01T01:50:00.596Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=15 choice=D
+2026-12-01T01:50:02.359Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=15 choice=D correct=0 seconds=31.2
+2026-12-01T01:50:02.368Z,,,P05,1,novice,quiz-1.0,quiz_item,item=17 shown=1
+2026-12-01T01:50:39.721Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=17 choice=A
+2026-12-01T01:50:42.474Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=17 choice=A correct=0 seconds=40.1
+2026-12-01T01:50:42.491Z,,,P05,1,novice,quiz-1.0,quiz_item,item=19 shown=1
+2026-12-01T01:50:45.727Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=19 choice=B
+2026-12-01T01:50:48.366Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=19 choice=B correct=1 seconds=5.9
+2026-12-01T01:50:48.374Z,,,P05,1,novice,quiz-1.0,quiz_item,item=20 shown=1
+2026-12-01T01:50:54.121Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=20 choice=C
+2026-12-01T01:50:59.359Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=20 choice=C correct=0 seconds=11.0
+2026-12-01T01:50:59.375Z,,,P05,1,novice,quiz-1.0,quiz_item,item=21 shown=1
+2026-12-01T01:51:26.900Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=21 choice=B
+2026-12-01T01:51:30.434Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=21 choice=D
+2026-12-01T01:51:33.113Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=21 choice=D correct=0 seconds=33.7
+2026-12-01T01:51:33.121Z,,,P05,1,novice,quiz-1.0,quiz_item,item=22 shown=1
+2026-12-01T01:51:52.657Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=22 choice=A
+2026-12-01T01:52:09.038Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=22 choice=A correct=1 seconds=35.9
+2026-12-01T01:52:09.055Z,,,P05,1,novice,quiz-1.0,quiz_item,item=23 shown=1
+2026-12-01T01:52:30.939Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=23 choice=A
+2026-12-01T01:52:33.843Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=1 item=23
+2026-12-01T01:52:39.302Z,,,P05,1,novice,quiz-1.0,quiz_glossary,open=0 item=23
+2026-12-01T01:52:41.293Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=23 choice=A correct=0 seconds=32.2
+2026-12-01T01:52:41.302Z,,,P05,1,novice,quiz-1.0,quiz_item,item=24 shown=1
+2026-12-01T01:53:25.471Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=24 choice=A
+2026-12-01T01:53:27.343Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=24 choice=A correct=0 seconds=46.0
+2026-12-01T01:53:27.351Z,,,P05,1,novice,quiz-1.0,quiz_item,item=26 shown=1
+2026-12-01T01:53:43.242Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=26 choice=A
+2026-12-01T01:53:46.797Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=26 choice=A correct=0 seconds=19.4
+2026-12-01T01:53:46.813Z,,,P05,1,novice,quiz-1.0,quiz_item,item=28 shown=1
+2026-12-01T01:53:53.433Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=28 choice=C
+2026-12-01T01:53:55.321Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=28 choice=C correct=0 seconds=8.5
+2026-12-01T01:53:55.332Z,,,P05,1,novice,quiz-1.0,quiz_item,item=30 shown=1
+2026-12-01T01:54:01.368Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=30 choice=D
+2026-12-01T01:54:03.088Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=30 choice=D correct=0 seconds=7.8
+2026-12-01T01:54:03.096Z,,,P05,1,novice,quiz-1.0,quiz_item,item=31 shown=1
+2026-12-01T01:54:11.941Z,,,P05,1,novice,quiz-1.0,quiz_choice,item=31 choice=A
+2026-12-01T01:54:14.015Z,,,P05,1,novice,quiz-1.0,quiz_answer,item=31 choice=A correct=0 seconds=10.9
+2026-12-01T01:54:14.022Z,,,P05,1,novice,quiz-1.0,quiz_end,phase=post score=6/17 core=6/15 stretch=0/2 seconds=456.0 answered=17

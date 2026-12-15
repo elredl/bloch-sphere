@@ -1,0 +1,406 @@
+utc,session_s,lesson_s,participant,condition,stratum,app_version,event,fields
+2026-11-29T20:54:33.568Z,0.001,,P10,2,math_literate,1.0.0,session_start,source=manual app=1.0.0 unity=6000.6.0f1 platform=Android device=Oculus_Quest_3
+2026-11-29T20:54:33.661Z,0.095,,P10,2,math_literate,1.0.0,display_rate,hz=90.0 target=90 ok=1
+2026-11-29T20:54:33.666Z,0.100,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=calibrate head_dx=-0.273 head_dy=1.314 head_dz=-0.556 head_yaw=-49.5
+2026-11-29T20:54:44.645Z,11.079,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=calibrate head_dx=-0.256 head_dy=-0.064 head_dz=-0.643 head_yaw=-53.5
+2026-11-29T20:54:45.375Z,11.808,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=calibrate head_dx=0.264 head_dy=0.005 head_dz=-0.029 head_yaw=60.3
+2026-11-29T20:54:46.832Z,13.266,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=calibrate head_dx=-0.018 head_dy=-0.036 head_dz=-0.010 head_yaw=-2.8
+2026-11-29T20:54:51.858Z,18.292,,P10,2,math_literate,1.0.0,calibration,source=headset reason=start still=1 eye_height=1.162 yaw_corrected=-113.9 moved=0.507 plausible=1
+2026-11-29T20:54:55.123Z,21.557,,P10,2,math_literate,1.0.0,hmd_removed,reason=user_absent step=ready head_dx=-0.035 head_dy=-0.061 head_dz=0.072 head_yaw=-0.6
+2026-11-29T20:54:55.156Z,21.589,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=0.182 head_dy=-0.058 head_dz=-0.475 head_yaw=113.4
+2026-11-29T20:54:55.159Z,21.592,,P10,2,math_literate,1.0.0,hmd_returned,away_reason=user_absent step=ready head_dx=0.183 head_dy=-0.057 head_dz=-0.475 head_yaw=113.1
+2026-11-29T20:54:55.290Z,21.724,,P10,2,math_literate,1.0.0,hmd_removed,reason=user_absent step=ready head_dx=0.219 head_dy=-0.026 head_dz=-0.483 head_yaw=113.5
+2026-11-29T20:55:11.001Z,37.435,,P10,2,math_literate,1.0.0,hmd_returned,away_reason=user_absent step=ready head_dx=0.045 head_dy=0.002 head_dz=0.066 head_yaw=35.7
+2026-11-29T20:55:11.004Z,37.438,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=0.045 head_dy=0.002 head_dz=0.066 head_yaw=35.7
+2026-11-29T20:55:11.018Z,37.452,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=0.046 head_dy=0.002 head_dz=0.066 head_yaw=36.0
+2026-11-29T20:55:11.430Z,37.863,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=0.046 head_dy=0.002 head_dz=0.066 head_yaw=36.2
+2026-11-29T20:55:12.869Z,39.302,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=-0.649 head_dy=-0.170 head_dz=-0.955 head_yaw=-145.6
+2026-11-29T20:55:14.213Z,40.647,,P10,2,math_literate,1.0.0,tracking_origin_changed,step=ready head_dx=0.177 head_dy=0.074 head_dz=-0.474 head_yaw=114.0
+2026-11-29T20:55:17.337Z,43.771,,P10,2,math_literate,1.0.0,frame_rate,fps=63.9 worst_ms=603.3 missed=6 frames=3833 display_hz=90
+2026-11-29T20:55:25.723Z,52.157,,P10,2,math_literate,1.0.0,orientation_start,max=120 done_wait=10 input=controllers
+2026-11-29T20:55:58.383Z,84.817,,P10,2,math_literate,1.0.0,orientation_step,step=select round=1 t=32.67
+2026-11-29T20:56:00.694Z,87.128,,P10,2,math_literate,1.0.0,orientation_step,step=press round=1 t=34.98
+2026-11-29T20:56:13.206Z,99.639,,P10,2,math_literate,1.0.0,orientation_grab,round=1 mode=ray t=47.49
+2026-11-29T20:56:17.339Z,103.772,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T20:56:17.974Z,104.408,,P10,2,math_literate,1.0.0,orientation_step,step=rotate round=1 t=52.26
+2026-11-29T20:56:27.961Z,114.394,,P10,2,math_literate,1.0.0,orientation_end,rounds=1 steps=3 t=62.26
+2026-11-29T20:56:27.964Z,114.398,,P10,2,math_literate,1.0.0,intro_start,
+2026-11-29T20:56:27.974Z,114.407,,P10,2,math_literate,1.0.0,intro_box,box=foundation
+2026-11-29T20:56:50.694Z,137.128,,P10,2,math_literate,1.0.0,intro_next,box=foundation seconds=22.7
+2026-11-29T20:56:56.205Z,142.638,,P10,2,math_literate,1.0.0,intro_box,box=state
+2026-11-29T20:57:10.412Z,156.845,,P10,2,math_literate,1.0.0,intro_next,box=state seconds=14.2
+2026-11-29T20:57:16.512Z,162.946,,P10,2,math_literate,1.0.0,intro_box,box=complex
+2026-11-29T20:57:17.338Z,163.772,,P10,2,math_literate,1.0.0,frame_rate,fps=89.9 worst_ms=55.6 missed=2 frames=5395 display_hz=90
+2026-11-29T20:57:36.850Z,183.283,,P10,2,math_literate,1.0.0,intro_next,box=complex seconds=20.3
+2026-11-29T20:57:37.350Z,183.783,,P10,2,math_literate,1.0.0,intro_box,box=why
+2026-11-29T20:57:43.850Z,190.284,,P10,2,math_literate,1.0.0,intro_next,box=why seconds=6.5
+2026-11-29T20:57:57.038Z,203.471,,P10,2,math_literate,1.0.0,intro_box,box=four
+2026-11-29T20:58:17.338Z,223.772,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T20:58:19.593Z,226.027,,P10,2,math_literate,1.0.0,intro_next,box=four seconds=22.6
+2026-11-29T20:58:23.305Z,229.738,,P10,2,math_literate,1.0.0,intro_box,box=notfree
+2026-11-29T20:59:17.346Z,283.780,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-29T20:59:23.172Z,289.605,,P10,2,math_literate,1.0.0,intro_next,box=notfree seconds=59.9
+2026-11-29T20:59:36.151Z,302.584,,P10,2,math_literate,1.0.0,intro_box,box=bloch
+2026-11-29T20:59:45.306Z,311.739,,P10,2,math_literate,1.0.0,hmd_removed,reason=focus_lost step=intro head_dx=0.003 head_dy=0.079 head_dz=-0.035 head_yaw=18.4
+2026-11-29T20:59:48.487Z,314.920,,P10,2,math_literate,1.0.0,hmd_returned,away_reason=focus_lost step=intro head_dx=0.016 head_dy=0.108 head_dz=-0.057 head_yaw=29.0
+2026-11-29T21:00:00.005Z,326.438,,P10,2,math_literate,1.0.0,calibration,source=headset reason=resume still=1 eye_height=1.247 yaw_corrected=39.4 moved=0.310 plausible=1
+2026-11-29T21:00:09.193Z,335.626,,P10,2,math_literate,1.0.0,calibration,source=headset reason=resume still=1 eye_height=1.298 yaw_corrected=-2.9 moved=0.085 plausible=1
+2026-11-29T21:00:16.184Z,342.617,,P10,2,math_literate,1.0.0,calibration,source=headset reason=resume still=1 eye_height=1.293 yaw_corrected=92.0 moved=0.013 plausible=1
+2026-11-29T21:00:17.347Z,343.781,,P10,2,math_literate,1.0.0,frame_rate,fps=89.9 worst_ms=44.4 missed=1 frames=5397 display_hz=90
+2026-11-29T21:00:20.203Z,346.637,,P10,2,math_literate,1.0.0,hmd_resume,duration=34.89 ended_by=trigger step=intro
+2026-11-29T21:00:33.505Z,359.938,,P10,2,math_literate,1.0.0,hmd_removed,reason=focus_lost step=intro head_dx=-0.031 head_dy=-0.029 head_dz=-0.026 head_yaw=-114.8
+2026-11-29T21:00:35.651Z,362.084,,P10,2,math_literate,1.0.0,hmd_returned,away_reason=focus_lost step=intro head_dx=0.024 head_dy=-0.014 head_dz=-0.012 head_yaw=-121.0
+2026-11-29T21:00:40.129Z,366.562,,P10,2,math_literate,1.0.0,calibration,source=headset reason=resume still=1 eye_height=1.291 yaw_corrected=-116.6 moved=0.027 plausible=1
+2026-11-29T21:00:43.204Z,369.637,,P10,2,math_literate,1.0.0,hmd_resume,duration=9.69 ended_by=trigger step=intro
+2026-11-29T21:01:17.348Z,403.782,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:01:38.160Z,424.593,,P10,2,math_literate,1.0.0,intro_next,box=bloch seconds=122.0
+2026-11-29T21:01:42.081Z,428.515,,P10,2,math_literate,1.0.0,intro_box,box=globe
+2026-11-29T21:02:17.347Z,463.781,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:03:10.465Z,516.898,,P10,2,math_literate,1.0.0,intro_next,box=globe seconds=88.4
+2026-11-29T21:03:17.342Z,523.775,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5399 display_hz=90
+2026-11-29T21:03:24.465Z,530.899,,P10,2,math_literate,1.0.0,intro_box,box=turns
+2026-11-29T21:04:17.348Z,583.781,,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:04:52.815Z,619.249,,P10,2,math_literate,1.0.0,intro_next,box=turns seconds=88.3
+2026-11-29T21:04:54.516Z,620.950,,P10,2,math_literate,1.0.0,intro_end,seconds=506.6
+2026-11-29T21:04:54.775Z,621.208,0.000,P10,2,math_literate,1.0.0,lesson_start,clip=Placeholder Narration duration=915.0
+2026-11-29T21:04:54.786Z,621.219,0.010,P10,2,math_literate,1.0.0,segment_start,segment=qubit_on_sphere scheduled=0.000
+2026-11-29T21:04:56.872Z,623.305,2.105,P10,2,math_literate,1.0.0,box_shown,box=1 scheduled=2.100
+2026-11-29T21:05:17.349Z,643.783,2.105,P10,2,math_literate,1.0.0,frame_rate,fps=89.9 worst_ms=55.6 missed=1 frames=5397 display_hz=90
+2026-11-29T21:05:45.890Z,672.323,2.105,P10,2,math_literate,1.0.0,box_next,box=1 on_box=49.022
+2026-11-29T21:05:45.893Z,672.326,18.700,P10,2,math_literate,1.0.0,box_shown,box=2 scheduled=18.700
+2026-11-29T21:06:17.349Z,703.783,18.700,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5399 display_hz=90
+2026-11-29T21:06:20.261Z,706.694,18.700,P10,2,math_literate,1.0.0,box_next,box=2 on_box=34.367
+2026-11-29T21:06:28.116Z,714.549,40.100,P10,2,math_literate,1.0.0,step_next,step=turn_Ry(180) in_step=7.856
+2026-11-29T21:06:28.118Z,714.552,43.600,P10,2,math_literate,1.0.0,box_shown,box=3 scheduled=43.600
+2026-11-29T21:06:36.505Z,722.938,43.600,P10,2,math_literate,1.0.0,box_next,box=3 on_box=8.389
+2026-11-29T21:06:36.507Z,722.941,56.300,P10,2,math_literate,1.0.0,box_shown,box=4 scheduled=56.300
+2026-11-29T21:07:00.972Z,747.405,56.300,P10,2,math_literate,1.0.0,box_next,box=4 on_box=24.467
+2026-11-29T21:07:00.974Z,747.408,78.100,P10,2,math_literate,1.0.0,box_shown,box=5 scheduled=78.100
+2026-11-29T21:07:12.338Z,758.772,78.100,P10,2,math_literate,1.0.0,box_next,box=5 on_box=11.367
+2026-11-29T21:07:12.343Z,758.777,96.000,P10,2,math_literate,1.0.0,box_shown,box=6 scheduled=96.000
+2026-11-29T21:07:17.349Z,763.782,96.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:07:24.516Z,770.949,96.000,P10,2,math_literate,1.0.0,box_next,box=6 on_box=12.178
+2026-11-29T21:07:25.627Z,772.061,108.505,P10,2,math_literate,1.0.0,box_shown,box=7 scheduled=108.500
+2026-11-29T21:07:36.050Z,782.483,108.505,P10,2,math_literate,1.0.0,box_next,box=7 on_box=10.422
+2026-11-29T21:07:45.894Z,792.327,122.500,P10,2,math_literate,1.0.0,step_next,step=turn_Rz(90) in_step=9.844
+2026-11-29T21:07:50.593Z,797.027,126.000,P10,2,math_literate,1.0.0,step_next,step=turn_Rz(90) in_step=4.700
+2026-11-29T21:07:55.472Z,801.905,129.500,P10,2,math_literate,1.0.0,step_next,step=turn_Rz(90) in_step=4.878
+2026-11-29T21:07:55.474Z,801.908,133.000,P10,2,math_literate,1.0.0,box_shown,box=8 scheduled=133.000
+2026-11-29T21:08:17.345Z,823.778,133.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:08:25.056Z,831.490,133.000,P10,2,math_literate,1.0.0,box_next,box=8 on_box=29.589
+2026-11-29T21:08:26.178Z,832.612,153.308,P10,2,math_literate,1.0.0,box_shown,box=9 scheduled=153.300
+2026-11-29T21:08:44.199Z,850.633,153.308,P10,2,math_literate,1.0.0,box_next,box=9 on_box=18.022
+2026-11-29T21:08:44.205Z,850.638,166.000,P10,2,math_literate,1.0.0,pause_onset,pause=1 task=pause1 scheduled=166.000
+2026-11-29T21:09:02.839Z,869.272,166.000,P10,2,math_literate,1.0.0,placement_select,pause=1 choice=90
+2026-11-29T21:09:04.972Z,871.405,166.000,P10,2,math_literate,1.0.0,placement_pick,pause=1 choice=90
+2026-11-29T21:09:04.976Z,871.410,166.000,P10,2,math_literate,1.0.0,placement_locked,pause=1 x=1.000 y=0.000 z=0.000 error=0.0 correct=1 near=+ moved=1 rt=20.756
+2026-11-29T21:09:17.350Z,883.783,166.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5399 display_hz=90
+2026-11-29T21:09:18.294Z,884.727,166.000,P10,2,math_literate,1.0.0,prediction_select,pause=1 choice=50
+2026-11-29T21:09:19.372Z,885.806,166.000,P10,2,math_literate,1.0.0,prediction_response,pause=1 answer=50 rt=35.156
+2026-11-29T21:09:23.372Z,889.805,166.000,P10,2,math_literate,1.0.0,feedback_shown,pause=1 type=correct id=correct place_type=correct place_id=correct rt=39.167
+2026-11-29T21:09:28.183Z,894.616,166.000,P10,2,math_literate,1.0.0,pause_next,pause=1 in_pause=43.978
+2026-11-29T21:09:28.188Z,894.621,226.000,P10,2,math_literate,1.0.0,pause_offset,pause=1 scheduled=226.000
+2026-11-29T21:09:28.189Z,894.623,226.000,P10,2,math_literate,1.0.0,segment_start,segment=gates_are_turns scheduled=226.000
+2026-11-29T21:09:29.183Z,895.616,227.010,P10,2,math_literate,1.0.0,box_shown,box=10 scheduled=227.000
+2026-11-29T21:09:48.694Z,915.127,227.010,P10,2,math_literate,1.0.0,box_next,box=10 on_box=19.511
+2026-11-29T21:09:48.697Z,915.130,246.200,P10,2,math_literate,1.0.0,box_shown,box=11 scheduled=246.200
+2026-11-29T21:10:01.793Z,928.227,246.200,P10,2,math_literate,1.0.0,box_next,box=11 on_box=13.100
+2026-11-29T21:10:07.482Z,933.916,254.500,P10,2,math_literate,1.0.0,step_next,step=turn_Z in_step=5.689
+2026-11-29T21:10:07.488Z,933.921,258.000,P10,2,math_literate,1.0.0,box_shown,box=12 scheduled=258.000
+2026-11-29T21:10:17.349Z,943.783,258.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:10:21.494Z,947.927,258.000,P10,2,math_literate,1.0.0,box_next,box=12 on_box=14.011
+2026-11-29T21:10:22.616Z,949.049,280.508,P10,2,math_literate,1.0.0,box_shown,box=13 scheduled=280.500
+2026-11-29T21:10:34.506Z,960.939,280.508,P10,2,math_literate,1.0.0,box_next,box=13 on_box=11.889
+2026-11-29T21:10:34.508Z,960.942,298.000,P10,2,math_literate,1.0.0,box_shown,box=14 scheduled=298.000
+2026-11-29T21:10:52.471Z,978.905,298.000,P10,2,math_literate,1.0.0,box_next,box=14 on_box=17.967
+2026-11-29T21:10:57.616Z,984.049,309.800,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=5.144
+2026-11-29T21:10:57.618Z,984.051,313.300,P10,2,math_literate,1.0.0,box_shown,box=15 scheduled=313.300
+2026-11-29T21:11:04.427Z,990.860,313.300,P10,2,math_literate,1.0.0,box_next,box=15 on_box=6.811
+2026-11-29T21:11:05.538Z,991.972,327.108,P10,2,math_literate,1.0.0,box_shown,box=16 scheduled=327.100
+2026-11-29T21:11:17.350Z,1003.783,327.108,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:11:23.294Z,1009.728,327.108,P10,2,math_literate,1.0.0,box_next,box=16 on_box=17.756
+2026-11-29T21:11:36.027Z,1022.460,339.300,P10,2,math_literate,1.0.0,step_next,step=turn_X in_step=12.733
+2026-11-29T21:11:36.030Z,1022.463,342.800,P10,2,math_literate,1.0.0,box_shown,box=17 scheduled=342.800
+2026-11-29T21:11:46.049Z,1032.483,342.800,P10,2,math_literate,1.0.0,box_next,box=17 on_box=10.022
+2026-11-29T21:11:46.052Z,1032.486,360.300,P10,2,math_literate,1.0.0,box_shown,box=18 scheduled=360.300
+2026-11-29T21:12:05.338Z,1051.771,360.300,P10,2,math_literate,1.0.0,box_next,box=18 on_box=19.289
+2026-11-29T21:12:10.660Z,1057.094,373.000,P10,2,math_literate,1.0.0,step_next,step=turn_Y in_step=5.322
+2026-11-29T21:12:10.665Z,1057.099,376.500,P10,2,math_literate,1.0.0,box_shown,box=19 scheduled=376.500
+2026-11-29T21:12:17.350Z,1063.783,376.500,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:12:35.449Z,1081.883,376.500,P10,2,math_literate,1.0.0,box_next,box=19 on_box=24.789
+2026-11-29T21:12:49.693Z,1096.127,394.800,P10,2,math_literate,1.0.0,step_next,step=turn_H in_step=14.244
+2026-11-29T21:12:49.696Z,1096.129,398.300,P10,2,math_literate,1.0.0,box_shown,box=20 scheduled=398.300
+2026-11-29T21:13:17.349Z,1123.783,398.300,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.2 missed=0 frames=5400 display_hz=90
+2026-11-29T21:13:44.538Z,1150.972,398.300,P10,2,math_literate,1.0.0,box_next,box=20 on_box=54.844
+2026-11-29T21:13:53.282Z,1159.716,417.900,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=8.744
+2026-11-29T21:13:53.285Z,1159.719,421.400,P10,2,math_literate,1.0.0,box_shown,box=21 scheduled=421.400
+2026-11-29T21:14:02.216Z,1168.649,421.400,P10,2,math_literate,1.0.0,box_next,box=21 on_box=8.933
+2026-11-29T21:14:02.219Z,1168.652,430.000,P10,2,math_literate,1.0.0,pause_onset,pause=2 task=pause2 scheduled=430.000
+2026-11-29T21:14:10.128Z,1176.561,430.000,P10,2,math_literate,1.0.0,placement_select,pause=2 choice=-
+2026-11-29T21:14:14.083Z,1180.516,430.000,P10,2,math_literate,1.0.0,placement_pick,pause=2 choice=-
+2026-11-29T21:14:14.088Z,1180.522,430.000,P10,2,math_literate,1.0.0,placement_locked,pause=2 x=-1.000 y=0.000 z=0.000 error=0.0 correct=1 near=- moved=1 rt=11.856
+2026-11-29T21:14:17.349Z,1183.783,430.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5399 display_hz=90
+2026-11-29T21:14:23.816Z,1190.249,430.000,P10,2,math_literate,1.0.0,prediction_select,pause=2 choice=50
+2026-11-29T21:14:24.649Z,1191.083,430.000,P10,2,math_literate,1.0.0,prediction_response,pause=2 answer=50 rt=22.422
+2026-11-29T21:14:28.649Z,1195.083,430.000,P10,2,math_literate,1.0.0,feedback_shown,pause=2 type=correct id=correct place_type=correct place_id=correct rt=26.433
+2026-11-29T21:14:30.649Z,1197.083,430.000,P10,2,math_literate,1.0.0,pause_next,pause=2 in_pause=28.433
+2026-11-29T21:14:30.652Z,1197.085,490.000,P10,2,math_literate,1.0.0,pause_offset,pause=2 scheduled=490.000
+2026-11-29T21:14:30.653Z,1197.087,490.000,P10,2,math_literate,1.0.0,segment_start,segment=undo_and_combine scheduled=490.000
+2026-11-29T21:14:32.749Z,1199.182,492.108,P10,2,math_literate,1.0.0,box_shown,box=22 scheduled=492.100
+2026-11-29T21:14:42.938Z,1209.372,492.108,P10,2,math_literate,1.0.0,box_next,box=22 on_box=10.189
+2026-11-29T21:14:51.005Z,1217.439,505.200,P10,2,math_literate,1.0.0,step_next,step=turn_X in_step=8.067
+2026-11-29T21:14:56.749Z,1223.182,508.700,P10,2,math_literate,1.0.0,step_next,step=turn_X in_step=5.744
+2026-11-29T21:14:56.754Z,1223.187,512.200,P10,2,math_literate,1.0.0,box_shown,box=23 scheduled=512.200
+2026-11-29T21:15:00.194Z,1226.627,512.200,P10,2,math_literate,1.0.0,box_next,box=23 on_box=3.444
+2026-11-29T21:15:01.316Z,1227.749,521.608,P10,2,math_literate,1.0.0,box_shown,box=24 scheduled=521.600
+2026-11-29T21:15:10.827Z,1237.261,521.608,P10,2,math_literate,1.0.0,box_next,box=24 on_box=9.511
+2026-11-29T21:15:16.572Z,1243.005,528.600,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=5.744
+2026-11-29T21:15:17.349Z,1243.783,532.100,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:15:20.838Z,1247.272,532.100,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=4.267
+2026-11-29T21:15:25.183Z,1251.616,535.600,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=4.344
+2026-11-29T21:15:31.116Z,1257.549,539.100,P10,2,math_literate,1.0.0,step_next,step=turn_S in_step=5.933
+2026-11-29T21:15:31.119Z,1257.552,542.600,P10,2,math_literate,1.0.0,box_shown,box=25 scheduled=542.600
+2026-11-29T21:15:40.438Z,1266.871,542.600,P10,2,math_literate,1.0.0,box_next,box=25 on_box=9.322
+2026-11-29T21:15:41.538Z,1267.972,558.501,P10,2,math_literate,1.0.0,box_shown,box=26 scheduled=558.500
+2026-11-29T21:16:17.345Z,1303.778,558.501,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:17:15.849Z,1362.283,558.501,P10,2,math_literate,1.0.0,box_next,box=26 on_box=94.311
+2026-11-29T21:17:17.360Z,1363.794,563.800,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5402 display_hz=90
+2026-11-29T21:18:03.905Z,1410.338,563.800,P10,2,math_literate,1.0.0,step_next,step=turn_H in_step=48.055
+2026-11-29T21:18:17.370Z,1423.803,567.300,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5402 display_hz=90
+2026-11-29T21:18:26.893Z,1433.327,567.300,P10,2,math_literate,1.0.0,step_next,step=turn_H in_step=22.989
+2026-11-29T21:18:26.898Z,1433.332,570.800,P10,2,math_literate,1.0.0,box_shown,box=27 scheduled=570.800
+2026-11-29T21:18:42.324Z,1448.758,570.800,P10,2,math_literate,1.0.0,box_next,box=27 on_box=15.433
+2026-11-29T21:18:46.999Z,1453.433,584.800,P10,2,math_literate,1.0.0,step_next,step=turn_H in_step=4.678
+2026-11-29T21:18:52.699Z,1459.132,588.300,P10,2,math_literate,1.0.0,step_next,step=turn_Z in_step=5.700
+2026-11-29T21:18:52.702Z,1459.136,591.800,P10,2,math_literate,1.0.0,box_shown,box=28 scheduled=591.800
+2026-11-29T21:19:16.004Z,1482.438,591.800,P10,2,math_literate,1.0.0,box_next,box=28 on_box=23.300
+2026-11-29T21:19:16.009Z,1482.443,608.000,P10,2,math_literate,1.0.0,pause_onset,pause=3 task=pause3 scheduled=608.000
+2026-11-29T21:19:17.366Z,1483.800,608.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5402 display_hz=90
+2026-11-29T21:19:18.500Z,1484.934,608.000,P10,2,math_literate,1.0.0,placement_select,pause=3 choice=1
+2026-11-29T21:19:19.278Z,1485.711,608.000,P10,2,math_literate,1.0.0,placement_pick,pause=3 choice=1
+2026-11-29T21:19:19.281Z,1485.714,608.000,P10,2,math_literate,1.0.0,placement_locked,pause=3 x=0.000 y=0.000 z=-1.000 error=0.0 correct=1 near=1 moved=1 rt=3.267
+2026-11-29T21:19:21.606Z,1488.039,608.000,P10,2,math_literate,1.0.0,prediction_select,pause=3 choice=0
+2026-11-29T21:19:22.316Z,1488.750,608.000,P10,2,math_literate,1.0.0,prediction_response,pause=3 answer=0 rt=6.300
+2026-11-29T21:19:26.316Z,1492.749,608.000,P10,2,math_literate,1.0.0,feedback_shown,pause=3 type=correct id=correct place_type=correct place_id=correct rt=10.311
+2026-11-29T21:19:40.854Z,1507.288,608.000,P10,2,math_literate,1.0.0,pause_next,pause=3 in_pause=24.856
+2026-11-29T21:19:40.862Z,1507.295,668.000,P10,2,math_literate,1.0.0,pause_offset,pause=3 scheduled=668.000
+2026-11-29T21:19:40.863Z,1507.297,668.000,P10,2,math_literate,1.0.0,segment_start,segment=measurement scheduled=668.000
+2026-11-29T21:19:41.872Z,1508.305,669.008,P10,2,math_literate,1.0.0,box_shown,box=29 scheduled=669.000
+2026-11-29T21:20:17.371Z,1543.805,669.008,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-29T21:20:27.627Z,1554.061,669.008,P10,2,math_literate,1.0.0,box_next,box=29 on_box=45.756
+2026-11-29T21:20:27.631Z,1554.065,698.600,P10,2,math_literate,1.0.0,box_shown,box=30 scheduled=698.600
+2026-11-29T21:20:38.928Z,1565.361,698.600,P10,2,math_literate,1.0.0,box_next,box=30 on_box=11.300
+2026-11-29T21:20:40.039Z,1566.472,715.407,P10,2,math_literate,1.0.0,box_shown,box=31 scheduled=715.400
+2026-11-29T21:20:46.438Z,1572.871,715.407,P10,2,math_literate,1.0.0,box_next,box=31 on_box=6.400
+2026-11-29T21:20:54.212Z,1580.645,720.700,P10,2,math_literate,1.0.0,step_next,step=turn_H in_step=7.778
+2026-11-29T21:20:54.215Z,1580.648,724.200,P10,2,math_literate,1.0.0,box_shown,box=32 scheduled=724.200
+2026-11-29T21:21:08.538Z,1594.971,724.200,P10,2,math_literate,1.0.0,box_next,box=32 on_box=14.322
+2026-11-29T21:21:17.371Z,1603.805,743.400,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=22.2 missed=1 frames=5400 display_hz=90
+2026-11-29T21:21:24.527Z,1610.960,743.400,P10,2,math_literate,1.0.0,step_next,step=measure_demo in_step=15.989
+2026-11-29T21:21:24.530Z,1610.963,753.400,P10,2,math_literate,1.0.0,box_shown,box=33 scheduled=753.400
+2026-11-29T21:21:32.460Z,1618.893,753.400,P10,2,math_literate,1.0.0,box_next,box=33 on_box=7.933
+2026-11-29T21:21:32.993Z,1619.426,764.011,P10,2,math_literate,1.0.0,box_shown,box=34 scheduled=764.000
+2026-11-29T21:22:07.827Z,1654.261,764.011,P10,2,math_literate,1.0.0,box_next,box=34 on_box=34.833
+2026-11-29T21:22:07.831Z,1654.264,785.800,P10,2,math_literate,1.0.0,box_shown,box=35 scheduled=785.800
+2026-11-29T21:22:17.372Z,1663.805,785.800,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5401 display_hz=90
+2026-11-29T21:22:27.905Z,1674.338,785.800,P10,2,math_literate,1.0.0,box_next,box=35 on_box=20.078
+2026-11-29T21:22:27.908Z,1674.341,807.200,P10,2,math_literate,1.0.0,box_shown,box=36 scheduled=807.200
+2026-11-29T21:22:35.961Z,1682.394,807.200,P10,2,math_literate,1.0.0,box_next,box=36 on_box=8.056
+2026-11-29T21:22:35.965Z,1682.399,820.300,P10,2,math_literate,1.0.0,box_shown,box=37 scheduled=820.300
+2026-11-29T21:23:01.383Z,1707.817,820.300,P10,2,math_literate,1.0.0,box_next,box=37 on_box=25.422
+2026-11-29T21:23:02.505Z,1708.939,843.207,P10,2,math_literate,1.0.0,box_shown,box=38 scheduled=843.200
+2026-11-29T21:23:17.370Z,1723.804,843.207,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:23:31.582Z,1738.016,843.207,P10,2,math_literate,1.0.0,box_next,box=38 on_box=29.078
+2026-11-29T21:23:31.585Z,1738.018,855.000,P10,2,math_literate,1.0.0,pause_onset,pause=4 task=pause4 scheduled=855.000
+2026-11-29T21:23:42.339Z,1748.772,855.000,P10,2,math_literate,1.0.0,placement_select,pause=4 choice=60
+2026-11-29T21:23:43.394Z,1749.827,855.000,P10,2,math_literate,1.0.0,placement_pick,pause=4 choice=60
+2026-11-29T21:23:43.397Z,1749.830,855.000,P10,2,math_literate,1.0.0,placement_locked,pause=4 x=0.866 y=0.000 z=0.500 error=0.0 correct=1 near=none moved=1 rt=11.800
+2026-11-29T21:23:47.061Z,1753.494,855.000,P10,2,math_literate,1.0.0,prediction_select,pause=4 choice=67
+2026-11-29T21:23:48.005Z,1754.438,855.000,P10,2,math_literate,1.0.0,prediction_response,pause=4 answer=67 rt=16.411
+2026-11-29T21:23:52.005Z,1758.439,855.000,P10,2,math_literate,1.0.0,measurement_demo,pause=4 shots=100 seed=57
+2026-11-29T21:24:01.539Z,1767.972,855.000,P10,2,math_literate,1.0.0,feedback_shown,pause=4 type=misconception id=probability_linear_in_angle place_type=correct place_id=correct rt=29.956
+2026-11-29T21:24:17.371Z,1783.805,855.000,P10,2,math_literate,1.0.0,frame_rate,fps=90.0 worst_ms=11.1 missed=0 frames=5400 display_hz=90
+2026-11-29T21:24:17.660Z,1784.094,855.000,P10,2,math_literate,1.0.0,pause_next,pause=4 in_pause=46.078
+2026-11-29T21:24:17.663Z,1784.097,915.000,P10,2,math_literate,1.0.0,pause_offset,pause=4 scheduled=915.000
+2026-11-29T21:24:17.665Z,1784.098,915.000,P10,2,math_literate,1.0.0,lesson_end,max_late_ms=10.6 paused_s=143.345 steps_s=1003.878 boxes=38 steps=22
+2026-11-29T21:24:17.667Z,1784.100,,P10,2,math_literate,1.0.0,session_end,status=completed events=225
+2026-11-29T20:31:15.379Z,,,P10,2,math_literate,quiz-1.0,quiz_start,phase=pre items=17 instrument=QISCIT-v1.0-17
+2026-11-29T20:37:25.369Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=5 shown=1
+2026-11-29T20:38:09.394Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=5 choice=C
+2026-11-29T20:38:10.759Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=45.4
+2026-11-29T20:38:10.770Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T20:39:53.326Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=6 choice=B
+2026-11-29T20:39:56.157Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=B correct=0 seconds=105.4
+2026-11-29T20:39:56.164Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=8 shown=1
+2026-11-29T20:40:40.981Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=8 choice=B
+2026-11-29T20:40:43.061Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=8 choice=B correct=0 seconds=46.9
+2026-11-29T20:40:43.072Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=9 shown=1
+2026-11-29T20:41:22.215Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=9 choice=C
+2026-11-29T20:41:24.388Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=9 choice=D
+2026-11-29T20:41:28.927Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=9 choice=D correct=0 seconds=45.9
+2026-11-29T20:41:28.946Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=10 shown=1
+2026-11-29T20:41:34.095Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=10 choice=C
+2026-11-29T20:41:37.112Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=10 choice=A
+2026-11-29T20:41:39.252Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=10 choice=C
+2026-11-29T20:41:40.524Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=11.6
+2026-11-29T20:41:40.536Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=15 shown=1
+2026-11-29T20:41:54.497Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=15 choice=C
+2026-11-29T20:41:59.440Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=15
+2026-11-29T20:42:12.767Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=15
+2026-11-29T20:42:14.537Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=15 choice=C correct=0 seconds=34.0
+2026-11-29T20:42:14.547Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=10 shown=1
+2026-11-29T20:42:14.990Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=0.4
+2026-11-29T20:42:15.001Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=9 shown=1
+2026-11-29T20:42:15.646Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=9 choice=D correct=0 seconds=0.6
+2026-11-29T20:42:15.657Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=8 shown=1
+2026-11-29T20:42:16.333Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=8 choice=B correct=0 seconds=0.7
+2026-11-29T20:42:16.345Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T20:42:16.882Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=B correct=0 seconds=0.5
+2026-11-29T20:42:16.893Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=5 shown=1
+2026-11-29T20:42:19.001Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=5
+2026-11-29T20:42:26.603Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=5
+2026-11-29T20:42:29.879Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=5
+2026-11-29T20:42:33.378Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=5
+2026-11-29T20:42:36.177Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=19.3
+2026-11-29T20:42:36.196Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T20:42:42.151Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=6
+2026-11-29T20:43:23.105Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=6
+2026-11-29T20:43:25.603Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=6
+2026-11-29T20:44:04.092Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=6
+2026-11-29T20:44:19.948Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=6
+2026-11-29T20:44:23.805Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=6
+2026-11-29T20:44:24.988Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=6 choice=A
+2026-11-29T20:44:33.626Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=A correct=1 seconds=117.4
+2026-11-29T20:44:33.637Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=8 shown=1
+2026-11-29T20:44:39.574Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=8 choice=C
+2026-11-29T20:44:43.456Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=8 choice=A
+2026-11-29T20:45:12.359Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=8 choice=A correct=0 seconds=38.7
+2026-11-29T20:45:12.369Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T20:45:12.943Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=A correct=1 seconds=0.6
+2026-11-29T20:45:12.955Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=5 shown=1
+2026-11-29T20:45:15.878Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=2.9
+2026-11-29T20:45:15.889Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T20:46:14.420Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=A correct=1 seconds=58.5
+2026-11-29T20:46:14.431Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=8 shown=1
+2026-11-29T20:46:20.041Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=8 choice=A correct=0 seconds=5.6
+2026-11-29T20:46:20.060Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=9 shown=1
+2026-11-29T20:46:23.923Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=9 choice=D correct=0 seconds=3.9
+2026-11-29T20:46:23.943Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=10 shown=1
+2026-11-29T20:46:27.063Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=3.1
+2026-11-29T20:46:27.073Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=9 shown=1
+2026-11-29T20:46:34.851Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=9 choice=D correct=0 seconds=7.8
+2026-11-29T20:46:34.859Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=10 shown=1
+2026-11-29T20:46:38.795Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=3.9
+2026-11-29T20:46:38.814Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=15 shown=1
+2026-11-29T20:46:43.553Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=15
+2026-11-29T20:46:47.432Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=15
+2026-11-29T20:46:50.216Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=15 choice=A
+2026-11-29T20:46:52.940Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=15 choice=A correct=1 seconds=14.1
+2026-11-29T20:46:52.951Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=17 shown=1
+2026-11-29T20:47:38.451Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=17
+2026-11-29T20:47:44.332Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=17
+2026-11-29T20:49:26.793Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=17 choice=D
+2026-11-29T20:49:27.933Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=17 choice=D correct=0 seconds=155.0
+2026-11-29T20:49:27.943Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=19 shown=1
+2026-11-29T20:49:34.908Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=19 choice=B
+2026-11-29T20:49:36.219Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=19 choice=B correct=1 seconds=8.3
+2026-11-29T20:49:36.229Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=20 shown=1
+2026-11-29T20:49:44.248Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=20
+2026-11-29T20:49:54.387Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=20
+2026-11-29T20:49:55.520Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=20 choice=D
+2026-11-29T20:50:05.824Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=20 choice=C
+2026-11-29T20:50:07.496Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=20
+2026-11-29T20:50:22.889Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=20
+2026-11-29T20:50:24.479Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=20 choice=C correct=0 seconds=48.2
+2026-11-29T20:50:24.489Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=21 shown=1
+2026-11-29T20:50:31.097Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=21 choice=B
+2026-11-29T20:50:43.351Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=21 choice=B correct=1 seconds=18.9
+2026-11-29T20:50:43.361Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=22 shown=1
+2026-11-29T20:50:55.781Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=22 choice=D
+2026-11-29T20:50:56.870Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=22 choice=D correct=0 seconds=13.5
+2026-11-29T20:50:56.880Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=23 shown=1
+2026-11-29T20:51:31.033Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=23 choice=A
+2026-11-29T20:51:32.062Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=23 choice=A correct=0 seconds=35.2
+2026-11-29T20:51:32.077Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=24 shown=1
+2026-11-29T20:51:45.970Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=24 choice=A
+2026-11-29T20:51:47.645Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=24 choice=A correct=0 seconds=15.6
+2026-11-29T20:51:47.654Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=26 shown=1
+2026-11-29T20:52:01.675Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=26 choice=B
+2026-11-29T20:52:14.684Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=26 choice=B correct=0 seconds=27.0
+2026-11-29T20:52:14.694Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=28 shown=1
+2026-11-29T20:52:37.019Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=28 choice=B
+2026-11-29T20:52:41.518Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=28 choice=B correct=1 seconds=26.8
+2026-11-29T20:52:41.528Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=30 shown=1
+2026-11-29T20:52:48.369Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=30 choice=C
+2026-11-29T20:52:50.368Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=30 choice=C correct=1 seconds=8.8
+2026-11-29T20:52:50.378Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=31 shown=1
+2026-11-29T20:52:59.387Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=31 choice=B
+2026-11-29T20:53:01.539Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=31 choice=B correct=0 seconds=11.2
+2026-11-29T20:53:01.550Z,,,P10,2,math_literate,quiz-1.0,quiz_end,phase=pre score=8/17 core=8/15 stretch=0/2 seconds=1306.2 answered=17
+2026-11-29T21:24:52.240Z,,,P10,2,math_literate,quiz-1.0,quiz_start,phase=post items=17 instrument=QISCIT-v1.0-17
+2026-11-29T21:25:12.644Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=5 shown=1
+2026-11-29T21:25:17.258Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=5
+2026-11-29T21:25:21.948Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=5
+2026-11-29T21:25:23.191Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=5 choice=B
+2026-11-29T21:25:27.166Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=5
+2026-11-29T21:25:32.602Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=5
+2026-11-29T21:25:33.537Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=5 choice=C
+2026-11-29T21:25:34.803Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=22.2
+2026-11-29T21:25:34.814Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=6 shown=1
+2026-11-29T21:25:42.454Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=6 choice=A
+2026-11-29T21:25:58.203Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=6 choice=A correct=1 seconds=23.4
+2026-11-29T21:25:58.213Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=8 shown=1
+2026-11-29T21:26:05.833Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=8 choice=C
+2026-11-29T21:26:07.056Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=8 choice=C correct=1 seconds=8.8
+2026-11-29T21:26:07.067Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=9 shown=1
+2026-11-29T21:26:15.648Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=9 choice=D
+2026-11-29T21:26:17.124Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=9 choice=D correct=0 seconds=10.1
+2026-11-29T21:26:17.135Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=10 shown=1
+2026-11-29T21:26:23.483Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=10 choice=C
+2026-11-29T21:26:25.310Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=10 choice=C correct=1 seconds=8.2
+2026-11-29T21:26:25.321Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=15 shown=1
+2026-11-29T21:26:31.763Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=15 choice=A
+2026-11-29T21:26:33.183Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=15 choice=A correct=1 seconds=7.9
+2026-11-29T21:26:33.193Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=17 shown=1
+2026-11-29T21:27:01.624Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=17 choice=C
+2026-11-29T21:27:03.190Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=17 choice=C correct=1 seconds=30.0
+2026-11-29T21:27:03.198Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=19 shown=1
+2026-11-29T21:27:05.522Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=19 choice=B
+2026-11-29T21:27:09.030Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=19 choice=B correct=1 seconds=5.8
+2026-11-29T21:27:09.040Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=20 shown=1
+2026-11-29T21:27:11.179Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=20 choice=D
+2026-11-29T21:27:15.226Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=20 choice=C
+2026-11-29T21:27:18.099Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=20 choice=C correct=0 seconds=9.1
+2026-11-29T21:27:18.118Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=21 shown=1
+2026-11-29T21:27:37.304Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=21 choice=B
+2026-11-29T21:27:40.311Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=21 choice=B correct=1 seconds=22.2
+2026-11-29T21:27:40.322Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=22 shown=1
+2026-11-29T21:27:51.653Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=22 choice=B
+2026-11-29T21:27:53.974Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=22 choice=B correct=0 seconds=13.7
+2026-11-29T21:27:53.993Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=23 shown=1
+2026-11-29T21:28:22.152Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=23 choice=A
+2026-11-29T21:28:25.648Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=23 choice=D
+2026-11-29T21:28:31.504Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=23 choice=D correct=1 seconds=37.5
+2026-11-29T21:28:31.523Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=24 shown=1
+2026-11-29T21:28:58.048Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=24
+2026-11-29T21:29:17.726Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=24
+2026-11-29T21:29:25.893Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=24
+2026-11-29T21:29:45.598Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=24
+2026-11-29T21:29:47.182Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=1 item=24
+2026-11-29T21:29:54.463Z,,,P10,2,math_literate,quiz-1.0,quiz_glossary,open=0 item=24
+2026-11-29T21:29:55.634Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=24 choice=B
+2026-11-29T21:29:56.738Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=24 choice=B correct=1 seconds=85.2
+2026-11-29T21:29:56.748Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=26 shown=1
+2026-11-29T21:30:09.333Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=26 choice=A
+2026-11-29T21:30:11.782Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=26 choice=B
+2026-11-29T21:30:13.255Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=26 choice=B correct=0 seconds=16.5
+2026-11-29T21:30:13.266Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=28 shown=1
+2026-11-29T21:30:17.207Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=28 choice=B
+2026-11-29T21:30:19.902Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=28 choice=B correct=1 seconds=6.6
+2026-11-29T21:30:19.914Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=30 shown=1
+2026-11-29T21:30:24.176Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=30 choice=C
+2026-11-29T21:30:25.414Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=30 choice=C correct=1 seconds=5.5
+2026-11-29T21:30:25.425Z,,,P10,2,math_literate,quiz-1.0,quiz_item,item=31 shown=1
+2026-11-29T21:30:32.192Z,,,P10,2,math_literate,quiz-1.0,quiz_choice,item=31 choice=C
+2026-11-29T21:30:35.766Z,,,P10,2,math_literate,quiz-1.0,quiz_answer,item=31 choice=C correct=1 seconds=10.3
+2026-11-29T21:30:35.776Z,,,P10,2,math_literate,quiz-1.0,quiz_end,phase=post score=13/17 core=11/15 stretch=2/2 seconds=343.5 answered=17

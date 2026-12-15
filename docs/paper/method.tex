@@ -1,0 +1,169 @@
+% Replaces the whole "Methodology and Study Design" section.
+% Uses the paper's existing \todo macro. Check every \todo before submitting.
+
+\section{Method}
+\label{sec:methodology}
+
+This section describes the sessions we ran on 17--18 November 2026 with 7
+participants. We plan to run 5 more participants (12 in total); the
+procedure will not change.
+
+\subsection{Research Questions}
+
+\begin{description}
+  \item[RQ1:] Does an embodied, prediction-driven immersive lesson produce
+    greater conceptual gain in single-qubit quantum computing than a passive
+    immersive lesson or a 2D lesson?
+  \item[RQ2:] Does prior math background moderate the benefit of the
+    embodied lesson, as Zable et al.\ observed for mathematically literate
+    participants~\cite{zable2020}?
+\end{description}
+
+Our proposal also asked whether the embodied lesson lowers extraneous
+cognitive load. We dropped the questionnaires from the study
+(Section~\ref{sec:measures}), so this paper does not address that question.
+
+\subsection{Design}
+
+The study used a three-condition between-subjects design, so that no
+participant saw the lesson twice. Each participant's condition was chosen
+at random and entered by hand on the headset or the laptop at the start of
+the session. Assignment was not balanced across conditions or blocked by math
+background, so the groups ended up unequal.
+
+All three conditions used the same lesson: the same text, the same segments
+in the same order, the same four pause tasks, and the same prediction
+questions and feedback (Table~\ref{tab:conditions}). The lesson was
+self-paced. Text appeared in boxes, and the participant pressed Next to move
+on, so time on task varied from person to person and was logged. The
+conditions differed in two ways only: the display (laptop or headset), and
+whether the participant turned the qubit by hand.
+
+\begin{table}[t]
+  \caption{The three conditions. Everything not listed was identical.}
+  \label{tab:conditions}
+  \small
+  \begin{tabular}{@{}p{0.2\columnwidth}p{0.23\columnwidth}p{0.23\columnwidth}p{0.23\columnwidth}@{}}
+    \toprule
+    & \textbf{C1: 2D} & \textbf{C2: Passive VR} & \textbf{C3: Embodied VR} \\
+    \midrule
+    Display & laptop, mouse & Quest~3 & Quest~3 \\
+    Lesson text, order, pauses & identical & identical & identical \\
+    Gate turns (21 in the lesson) & watched, 3\,s animation & watched, 3\,s animation & made by hand with the controller \\
+    Prediction questions (4) & mouse & controller ray & controller ray \\
+    Feedback & misconception-targeted & misconception-targeted & misconception-targeted \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Participants}
+\label{sec:participants}
+
+Seven participants took part: 3 in C1, 1 in C2 and 3 in C3. Following Zable
+et al.~\cite{zable2020}, we classed participants as math-literate if they
+reported formal education in complex numbers and as novices otherwise. Two
+participants were math-literate (one in C1, one in C2) and five were novices.
+Participants were friends, family members and classmates of the authors,
+recruited informally. Participants were identified only by codes (P01, P02,
+\dots). All seven completed the session; nobody withdrew.
+
+\subsection{Apparatus}
+
+The headset conditions ran on a Meta Quest~3 with its controllers (no hand
+tracking), with the display set to 90\,Hz. C1 ran on a laptop at
+1920$\times$1080 and 60\,Hz, with mouse input. Both versions were built in
+Unity 6 (6000.6.0f1) from the same project and were version 1.0.0 in every
+session. The knowledge test ran as a web page on the laptop.
+
+The app logged events, not continuous tracking. Each row held a timestamp,
+the participant code, condition and stratum, and the event: session start
+and end, lesson text boxes and Next presses, segment starts, pause onset and
+offset, prediction answers and response times, feedback shown, grabs and
+turns (C3), headset removal and return (Quest), window focus changes
+(laptop), and frame rate every 60\,s.
+
+\subsection{Lesson}
+
+The lesson began with a short introduction (9 text boxes) and had four
+segments: one qubit on the Bloch sphere; gates as turns; undoing and
+combining gates; and interference and measurement. It had 22 steps in all.
+After a text box, the turn that followed played (C1, C2) or waited for the
+participant to make it (C3). In C3, the gate's axis and a direction guide
+appeared, and the participant grabbed the tip of the state vector and turned
+it along the gate's arc; the vector followed the hand forward only and
+stopped at the end of the arc.
+
+Each segment ended in a pause. The sphere dimmed and the participant
+answered a prediction question: the measurement odds after a rotation
+(pauses 1 and 4, five choices) or where the state vector would end up
+(pauses 2 and 3, six positions on the sphere). The first answer locked. The
+operation then played (C1, C2) or was made by the participant (C3), and
+feedback followed. Feedback either confirmed a correct answer, explained the
+specific misconception a wrong answer pointed to, or gave a general
+explanation for wrong answers that matched no known misconception. Pause~4
+also showed repeated measurements of the state as a histogram.
+
+\subsection{Measures}
+\label{sec:measures}
+
+\paragraph{Knowledge test.} We used 17 items from QISCIT~\cite{qiscit2026}:
+the 15 items that match the lesson's content (the core score) plus 2 harder
+stretch items. Participants took the same 17 items before and after the
+lesson. A glossary was available throughout and no right or wrong answers
+were shown. Participants could go back and change answers; we scored the
+last answer given to each item. The primary outcome was the core score
+(0--15).
+
+\paragraph{Engagement.} From the lesson logs: time spent on each lesson text
+box, lesson duration, and the number of prediction questions answered
+correctly (0--4).
+
+\paragraph{Dropped measures.} Our proposal also included transfer items,
+extraneous load questions, the NASA-TLX, a presence scale, a simulator
+sickness questionnaire, and interest and self-efficacy items. We dropped all
+of these from the study and will not add them for the remaining
+participants.
+
+\subsection{Procedure}
+
+Sessions were run one participant at a time.
+\begin{enumerate}
+  \item \textbf{Consent.} The experimenter explained the study, that
+    participation was voluntary, and that the participant could stop at any
+    time. Participants gave verbal consent.
+  \item \textbf{Pretest.} The 17 QISCIT items on the laptop (median
+    10.2\,min, range 6.1--29.7).
+  \item \textbf{Orientation.} One practice round in the lesson's
+    environment: select a target, press a button, and turn a cube about an
+    axis. Headset participants used the controllers and laptop participants
+    used the mouse.
+  \item \textbf{Lesson.} The self-paced lesson described above (median
+    16.1\,min, range 7.0--21.6).
+  \item \textbf{Posttest.} The same 17 items on the laptop (median 8.6\,min,
+    range 4.5--34.9).
+\end{enumerate}
+
+\subsection{Analysis}
+
+With 7 participants in groups of 3, 1 and 3, and no random assignment, we
+analyzed the data descriptively. We report each participant's scores and the
+group's means, standard deviations, medians and ranges, and run no
+significance tests. Quiz scores were recomputed from the raw logs with a
+Python script (\texttt{tools/analyze\_pilot.py} in the repository), which
+matched the quiz app's own scores in all 14 tests.
+
+\paragraph{Remaining.} Five more participants are planned. Once they have
+run, we will rerun the same script and report all 12. Even at 12, the groups
+will be too small for the inferential analysis in our proposal (ANCOVA on
+posttest with pretest as covariate), so the final analysis will also be
+descriptive. We are also adding a rule for flagging rushed answers (for
+example, an item answered in under 10\,s), applied the same way to every
+participant.
+
+\subsection{Ethics}
+
+This study was a course project and was not reviewed by the Institutional
+Review Board; its results are reported only for the course. Data are
+identified only by participant code, are kept by the authors, and are used
+only for this course. The app recorded no names and no continuous head or
+hand tracking.

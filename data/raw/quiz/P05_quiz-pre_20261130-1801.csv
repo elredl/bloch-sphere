@@ -1,0 +1,98 @@
+utc,session_s,lesson_s,participant,condition,stratum,app_version,event,fields
+2026-12-01T01:01:15.221Z,,,P05,,,quiz-1.0,quiz_start,phase=pre items=17 instrument=QISCIT-v1.0-17
+2026-12-01T01:05:01.249Z,,,P05,,,quiz-1.0,quiz_item,item=5 shown=1
+2026-12-01T01:05:20.883Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=5
+2026-12-01T01:06:06.143Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=5
+2026-12-01T01:06:21.572Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=5
+2026-12-01T01:06:28.063Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=5
+2026-12-01T01:06:34.305Z,,,P05,,,quiz-1.0,quiz_choice,item=5 choice=B
+2026-12-01T01:06:38.405Z,,,P05,,,quiz-1.0,quiz_choice,item=5 choice=C
+2026-12-01T01:06:39.287Z,,,P05,,,quiz-1.0,quiz_answer,item=5 choice=C correct=1 seconds=98.0
+2026-12-01T01:06:39.298Z,,,P05,,,quiz-1.0,quiz_item,item=6 shown=1
+2026-12-01T01:07:07.475Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=6
+2026-12-01T01:07:17.274Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=6
+2026-12-01T01:07:23.605Z,,,P05,,,quiz-1.0,quiz_choice,item=6 choice=B
+2026-12-01T01:07:25.248Z,,,P05,,,quiz-1.0,quiz_answer,item=6 choice=B correct=0 seconds=46.0
+2026-12-01T01:07:25.258Z,,,P05,,,quiz-1.0,quiz_item,item=8 shown=1
+2026-12-01T01:07:47.768Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=8
+2026-12-01T01:08:03.672Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=8
+2026-12-01T01:08:06.204Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=8
+2026-12-01T01:08:19.227Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=8
+2026-12-01T01:08:24.621Z,,,P05,,,quiz-1.0,quiz_choice,item=8 choice=C
+2026-12-01T01:08:25.483Z,,,P05,,,quiz-1.0,quiz_answer,item=8 choice=C correct=1 seconds=60.2
+2026-12-01T01:08:25.493Z,,,P05,,,quiz-1.0,quiz_item,item=9 shown=1
+2026-12-01T01:08:35.976Z,,,P05,,,quiz-1.0,quiz_choice,item=9 choice=D
+2026-12-01T01:08:36.184Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:08:42.146Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:09:21.406Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:10:09.742Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:10:16.798Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=9
+2026-12-01T01:10:30.081Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=9
+2026-12-01T01:10:30.826Z,,,P05,,,quiz-1.0,quiz_choice,item=9 choice=C
+2026-12-01T01:10:31.975Z,,,P05,,,quiz-1.0,quiz_answer,item=9 choice=C correct=0 seconds=126.5
+2026-12-01T01:10:31.985Z,,,P05,,,quiz-1.0,quiz_item,item=10 shown=1
+2026-12-01T01:10:37.315Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=10
+2026-12-01T01:11:05.387Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=10
+2026-12-01T01:11:15.201Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=10
+2026-12-01T01:11:38.499Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=10
+2026-12-01T01:11:43.474Z,,,P05,,,quiz-1.0,quiz_choice,item=10 choice=D
+2026-12-01T01:11:45.441Z,,,P05,,,quiz-1.0,quiz_choice,item=10 choice=A
+2026-12-01T01:11:53.553Z,,,P05,,,quiz-1.0,quiz_answer,item=10 choice=A correct=0 seconds=81.6
+2026-12-01T01:11:53.563Z,,,P05,,,quiz-1.0,quiz_item,item=15 shown=1
+2026-12-01T01:12:04.768Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=15
+2026-12-01T01:12:17.807Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=15
+2026-12-01T01:12:24.668Z,,,P05,,,quiz-1.0,quiz_choice,item=15 choice=A
+2026-12-01T01:12:26.007Z,,,P05,,,quiz-1.0,quiz_answer,item=15 choice=A correct=1 seconds=32.4
+2026-12-01T01:12:26.018Z,,,P05,,,quiz-1.0,quiz_item,item=17 shown=1
+2026-12-01T01:12:31.565Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=17
+2026-12-01T01:12:47.074Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=17
+2026-12-01T01:12:54.473Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=17
+2026-12-01T01:13:07.842Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=17
+2026-12-01T01:13:15.737Z,,,P05,,,quiz-1.0,quiz_choice,item=17 choice=D
+2026-12-01T01:13:16.771Z,,,P05,,,quiz-1.0,quiz_answer,item=17 choice=D correct=0 seconds=50.8
+2026-12-01T01:13:16.781Z,,,P05,,,quiz-1.0,quiz_item,item=19 shown=1
+2026-12-01T01:13:22.467Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=19
+2026-12-01T01:13:33.739Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=19
+2026-12-01T01:13:36.982Z,,,P05,,,quiz-1.0,quiz_choice,item=19 choice=D
+2026-12-01T01:13:37.958Z,,,P05,,,quiz-1.0,quiz_answer,item=19 choice=D correct=0 seconds=21.2
+2026-12-01T01:13:37.966Z,,,P05,,,quiz-1.0,quiz_item,item=20 shown=1
+2026-12-01T01:13:50.826Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=20
+2026-12-01T01:14:28.054Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=20
+2026-12-01T01:14:34.386Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=20
+2026-12-01T01:14:48.608Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=20
+2026-12-01T01:14:49.669Z,,,P05,,,quiz-1.0,quiz_choice,item=20 choice=D
+2026-12-01T01:14:50.380Z,,,P05,,,quiz-1.0,quiz_answer,item=20 choice=D correct=1 seconds=72.4
+2026-12-01T01:14:50.390Z,,,P05,,,quiz-1.0,quiz_item,item=21 shown=1
+2026-12-01T01:15:05.612Z,,,P05,,,quiz-1.0,quiz_choice,item=21 choice=D
+2026-12-01T01:15:06.879Z,,,P05,,,quiz-1.0,quiz_answer,item=21 choice=D correct=0 seconds=16.5
+2026-12-01T01:15:06.889Z,,,P05,,,quiz-1.0,quiz_item,item=22 shown=1
+2026-12-01T01:15:24.657Z,,,P05,,,quiz-1.0,quiz_choice,item=22 choice=D
+2026-12-01T01:15:25.637Z,,,P05,,,quiz-1.0,quiz_answer,item=22 choice=D correct=0 seconds=18.7
+2026-12-01T01:15:25.649Z,,,P05,,,quiz-1.0,quiz_item,item=23 shown=1
+2026-12-01T01:15:37.321Z,,,P05,,,quiz-1.0,quiz_choice,item=23 choice=A
+2026-12-01T01:15:37.982Z,,,P05,,,quiz-1.0,quiz_answer,item=23 choice=A correct=0 seconds=12.3
+2026-12-01T01:15:37.994Z,,,P05,,,quiz-1.0,quiz_item,item=24 shown=1
+2026-12-01T01:15:41.855Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=24
+2026-12-01T01:15:56.173Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=24
+2026-12-01T01:15:59.120Z,,,P05,,,quiz-1.0,quiz_choice,item=24 choice=C
+2026-12-01T01:16:00.012Z,,,P05,,,quiz-1.0,quiz_answer,item=24 choice=C correct=0 seconds=22.0
+2026-12-01T01:16:00.022Z,,,P05,,,quiz-1.0,quiz_item,item=26 shown=1
+2026-12-01T01:16:14.108Z,,,P05,,,quiz-1.0,quiz_choice,item=26 choice=A
+2026-12-01T01:16:15.565Z,,,P05,,,quiz-1.0,quiz_answer,item=26 choice=A correct=0 seconds=15.5
+2026-12-01T01:16:15.575Z,,,P05,,,quiz-1.0,quiz_item,item=24 shown=1
+2026-12-01T01:16:20.319Z,,,P05,,,quiz-1.0,quiz_answer,item=24 choice=C correct=0 seconds=4.7
+2026-12-01T01:16:20.339Z,,,P05,,,quiz-1.0,quiz_item,item=26 shown=1
+2026-12-01T01:16:21.386Z,,,P05,,,quiz-1.0,quiz_answer,item=26 choice=A correct=0 seconds=1.0
+2026-12-01T01:16:21.396Z,,,P05,,,quiz-1.0,quiz_item,item=28 shown=1
+2026-12-01T01:16:25.778Z,,,P05,,,quiz-1.0,quiz_choice,item=28 choice=C
+2026-12-01T01:16:26.300Z,,,P05,,,quiz-1.0,quiz_answer,item=28 choice=C correct=0 seconds=4.9
+2026-12-01T01:16:26.310Z,,,P05,,,quiz-1.0,quiz_item,item=30 shown=1
+2026-12-01T01:16:31.418Z,,,P05,,,quiz-1.0,quiz_choice,item=30 choice=D
+2026-12-01T01:16:32.290Z,,,P05,,,quiz-1.0,quiz_choice,item=30 choice=C
+2026-12-01T01:16:32.972Z,,,P05,,,quiz-1.0,quiz_answer,item=30 choice=C correct=1 seconds=6.7
+2026-12-01T01:16:32.982Z,,,P05,,,quiz-1.0,quiz_item,item=31 shown=1
+2026-12-01T01:16:44.630Z,,,P05,,,quiz-1.0,quiz_choice,item=31 choice=A
+2026-12-01T01:16:45.651Z,,,P05,,,quiz-1.0,quiz_glossary,open=1 item=31
+2026-12-01T01:17:09.963Z,,,P05,,,quiz-1.0,quiz_glossary,open=0 item=31
+2026-12-01T01:17:12.204Z,,,P05,,,quiz-1.0,quiz_answer,item=31 choice=A correct=0 seconds=39.2
+2026-12-01T01:17:12.222Z,,,P05,,,quiz-1.0,quiz_end,phase=pre score=5/17 core=5/15 stretch=0/2 seconds=957.0 answered=17

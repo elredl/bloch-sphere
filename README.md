@@ -133,10 +133,10 @@ The slope figure (Figure `fig:slopes`) is drawn by pgfplots inside `main.tex`. I
 `tools/combine_all12.py` rebuilds the table from the raw logs:
 
 ```bash
-python3 tools/combine_all12.py <QubitLesson_Pilot_Data_20261118.zip> <study_data/<pull folder>> data/all12_rebuilt.csv
+python3 tools/combine_all12.py data/QubitLesson_Pilot_Data_20261118.zip data/raw all12_rebuilt.csv
 ```
 
-It rescores every quiz from the raw answer events, keeping the last non-empty answer per item. It asserts that each score matches the quiz app's own score, computes the lesson measures from the session events, and then prints the same summary. `tools/analyze_pilot.py` is the earlier analysis of the first pilot export only.
+It rescores every quiz from the raw answer events, keeping the last non-empty answer per item. It asserts that each score matches the quiz app's own score, computes the lesson measures from the session events, and then prints the same summary. Its output is identical to `data/all12.csv`. `tools/analyze_pilot.py` is the earlier analysis of the first pilot export only.
 
 ### Data
 
@@ -147,9 +147,10 @@ It rescores every quiz from the raw answer events, keeping the last non-empty an
 | `data/all12.csv` | One row per participant (n = 12): condition, stratum, core and total quiz scores, gain, lesson minutes, median box time, predictions correct, quiz minutes, headset removals, batch |
 | `data/raw/P*_C*.csv` | Raw session event logs (P04, P05, P07, P08, P09, P10, P13) |
 | `data/raw/quiz/` | Raw pretest and posttest logs for the five later participants (P04, P05, P08, P09, P10) |
+| `data/QubitLesson_Pilot_Data_20261118.zip` | The pilot export, as exported: raw session and quiz logs, a summary and a README for the first seven participants (P01, P02, P03, P07, P11, P13, P14) |
 | `data/allocation_example.csv` | Test codes for trying the app; not study data |
 
-The raw logs of the first pilot batch (P01, P02, P03, P07, P11, P13, P14) are in the pilot export `QubitLesson_Pilot_Data_20261118.zip`. That file is not in this repository, so `combine_all12.py` cannot be run from the repository alone. `describe_all12.py` reproduces every number in the paper from `data/all12.csv`. Test sessions (P98, P99) are left out.
+All the raw data is here, so the full analysis runs from the repository: `combine_all12.py` rebuilds `data/all12.csv` byte for byte from the raw logs. Test sessions (P98, P99) are left out.
 
 `data/all12.csv` columns:
 - `pre`, `post`, `gain`: core items, out of 15

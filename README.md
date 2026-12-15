@@ -14,6 +14,11 @@ taken as a pretest and a posttest on a laptop.
 
 - Demo video (unlisted YouTube): https://youtu.be/ewGEd-DRAjw
 - Paper: `docs/paper/main.tex`
+- Ready-to-run builds: https://github.com/elredl/bloch-sphere/releases/tag/final
+  - `lesson.apk`: Quest 3, conditions 2 and 3. Install with `adb install -r lesson.apk`.
+  - `qubit-lesson-linux-x86_64.tar.gz`: desktop, condition 1. Unpack it and run `./lesson.x86_64`.
+
+  These are version 1.0.0, the builds the participants used, made from commit 030e6ab. The commits after it change no lesson code.
 
 ## Repository layout
 
